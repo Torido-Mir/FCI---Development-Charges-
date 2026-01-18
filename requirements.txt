@@ -1,0 +1,24 @@
+# Core Web Scraping
+playwright==1.40.0
+aiofiles
+aiohttp
+tldextract
+rapidfuzz
+
+# Data Processing & Extraction (Stage 1)
+pandas
+openpyxl
+numpy
+pikepdf
+html5lib
+beautifulsoup4
+
+# Image Processing & OCR (Stage 2 & 3)
+pdf2image
+opencv-python-headless
+pytesseract
+Pillow
+
+# Utils
+requests
+python-dotenv

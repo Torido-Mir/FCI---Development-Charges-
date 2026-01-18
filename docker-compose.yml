@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  scraper:
+    build: .
+    volumes:
+      - .:/app
+      - ./data:/app/data  # Ensures scraped PDFs persist on your host machine
+    environment:
+      - VERSION=3.0       # Set your global variables here
+      - FAST_MODE=True
+    ipc: host             # Recommended for Chromium to prevent crashes
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: dc_database
+    ports:
+      - "5432:5432"

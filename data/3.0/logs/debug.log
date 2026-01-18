@@ -1,0 +1,1214 @@
+2026-01-14 23:24:03 - DEBUG - Running scrape_all
+2026-01-14 23:24:03 - INFO - Scraping all links from data base
+2026-01-14 23:24:03 - DEBUG - Running scrape_mun_pages on lambtonshores
+2026-01-14 23:24:03 - DEBUG - Change working data to lambtonshores
+2026-01-14 23:24:03 - DEBUG - {'name': 'lambtonshores', 'dir': '/app/data/3.0/municipalities/lambtonshores', 'pdf': {}}
+2026-01-14 23:24:03 - DEBUG - ------------------------------
+2026-01-14 23:24:03 - INFO - Scrapping: https://www.lambtonshores.ca/en/invest-and-build/development-charges.aspx
+2026-01-14 23:24:03 - DEBUG - href text: , content_type: text/html; charset=utf-8
+2026-01-14 23:24:03 - DEBUG - Type: Not pdf
+2026-01-14 23:24:10 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:24:11 - DEBUG - Found 3 hrefs:
+2026-01-14 23:24:11 - DEBUG - https://www.lambtonshores.ca/privacy-policy/
+2026-01-14 23:24:11 - DEBUG - href text: Privacy Policy, content_type: text/html; charset=utf-8
+2026-01-14 23:24:11 - DEBUG - Type: Not pdf
+2026-01-14 23:24:11 - DEBUG - https://www.lambtonshores.ca/
+2026-01-14 23:24:12 - DEBUG - href text: new website, content_type: text/html; charset=utf-8
+2026-01-14 23:24:12 - DEBUG - Type: Not pdf
+2026-01-14 23:24:12 - DEBUG - https://www.lambtonshores.ca/
+2026-01-14 23:24:12 - DEBUG - href text: home page, content_type: text/html; charset=utf-8
+2026-01-14 23:24:12 - DEBUG - Type: Not pdf
+2026-01-14 23:24:12 - DEBUG - Found 0 data from handle_pdfs
+2026-01-14 23:24:12 - DEBUG - Running handle_tables
+2026-01-14 23:24:12 - DEBUG - Found 0 tables
+2026-01-14 23:24:12 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:24:12 - DEBUG - Non pdfs found: {'https://www.lambtonshores.ca/privacy-policy/', 'https://www.lambtonshores.ca/'}
+2026-01-14 23:24:12 - DEBUG - Data found: 0
+2026-01-14 23:24:12 - INFO - No data found for https://www.lambtonshores.ca/en/invest-and-build/development-charges.aspx
+2026-01-14 23:24:12 - DEBUG - Running scrape_mun_pages on york
+2026-01-14 23:24:12 - DEBUG - Change working data to york
+2026-01-14 23:24:12 - DEBUG - {'name': 'york', 'dir': '/app/data/3.0/municipalities/york', 'pdf': {}}
+2026-01-14 23:24:12 - DEBUG - ------------------------------
+2026-01-14 23:24:12 - INFO - Scrapping: https://www.york.ca/business/land-development/development-charges
+2026-01-14 23:24:12 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:24:12 - DEBUG - Type: Not pdf
+2026-01-14 23:24:15 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:24:15 - DEBUG - Found 5 hrefs:
+2026-01-14 23:24:15 - DEBUG - https://www.york.ca/business/economic-and-development-services/land-development/land-development-legal-services-0
+2026-01-14 23:24:16 - DEBUG - href text: Regional Development Charge Agreement, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:16 - DEBUG - Type: Not pdf
+2026-01-14 23:24:16 - DEBUG - https://www.york.ca/york-region/local-municipalities
+2026-01-14 23:24:16 - DEBUG - href text: local municipalities, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:16 - DEBUG - Type: Not pdf
+2026-01-14 23:24:16 - DEBUG - https://www.york.ca/york-region/local-municipalities
+2026-01-14 23:24:16 - DEBUG - href text: local municipalities, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:16 - DEBUG - Type: Not pdf
+2026-01-14 23:24:16 - DEBUG - https://www.york.ca/york-region/local-municipalities
+2026-01-14 23:24:16 - DEBUG - href text: local municipalities, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:16 - DEBUG - Type: Not pdf
+2026-01-14 23:24:17 - DEBUG - https://www.york.ca/york-region/local-municipalities
+2026-01-14 23:24:17 - DEBUG - href text: local municipalities, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:17 - DEBUG - Type: Not pdf
+2026-01-14 23:24:17 - DEBUG - Found 0 data from handle_pdfs
+2026-01-14 23:24:17 - DEBUG - Running handle_tables
+2026-01-14 23:24:17 - DEBUG - Found 8 tables
+2026-01-14 23:24:17 - DEBUG - <table><thead><tr><th>Rental Incentive</th><th>Detail</th></tr></thead><tbody><tr><td colspan="2"><em><strong>Development Charges Act, 1997*&nbsp;</strong></em></td></tr><tr><td><strong>Discounts</strong>&nbsp;</td><td>Less than 2 bedrooms – 15% discount&nbsp;<br>2 Bedroom – 20% discount&nbsp;<br>3 Bedroom plus – 25% discount&nbsp;</td></tr><tr><td><strong>Instalment Payments&nbsp;</strong></td><td>In equal annual instalments, beginning at occupancy permit/first occupancy and continuing for five years&nbsp;</td></tr><tr><td><strong>York Region Development Charges exemptions and deferrals</strong></td><td><p>Full or partial development charges exemptions for private and non-profit developers of affordable rental housing under the Municipal Housing Facilities Bylaw</p><p>Development charges deferrals for rental buildings, the duration of which ranges as follows:</p><p>3  years – no affordability requirement, available Region-wide</p><p>Change of Use – Average Market Rents that are less than, or equal to, 200% of Average Market Rent for private apartments by bedroom type, available Region-wide</p></td></tr><tr><td colspan="2"><p>*Note: Affordable rental are eligible for a full development charge exemption under section 4.1 of the <em>Development Charges Act, 1997</em>. Affordable rental has been defined as the lesser of 30% of local municipal gross household income for renter households at the 6th income decile or the average market rent as defined in the Affordable Residential Units bulletin. &nbsp;</p><p>Subject to section 4.2 of the <em>Development Charges Act, 1997</em>, non-profit housing may be eligible for a full development charges exemption. For more information on this, or the other incentives listed above, please contact the Manager, Development Financing Administration at 1-877-464-9675, Ext. 71696.&nbsp;</p></td></tr></tbody></table>
+2026-01-14 23:24:17 - DEBUG -                                     Rental Incentive                                             Detail
+0                       development charges act 1997                       development charges act 1997
+1                                          discounts  less than 2 bedrooms 15 discount 2 bedroom 20 ...
+2                                instalment payments  in equal annual instalments beginning at occup...
+3  york region development charges exemptions and...  full or partial development charges exemptions...
+4  note affordable rental are eligible for a full...  note affordable rental are eligible for a full...
+2026-01-14 23:24:17 - DEBUG - Numeric ratio: 0.6, Match dc type: True, Match service type: False
+2026-01-14 23:24:17 - DEBUG - Type: Relevant
+2026-01-14 23:24:17 - INFO - Saving table 1
+2026-01-14 23:24:17 - DEBUG - Saving to Excel:                                     Rental Incentive                                             Detail
+0                       development charges act 1997                       development charges act 1997
+1                                          discounts  less than 2 bedrooms 15 discount 2 bedroom 20 ...
+2                                instalment payments  in equal annual instalments beginning at occup...
+3  york region development charges exemptions and...  full or partial development charges exemptions...
+4  note affordable rental are eligible for a full...  note affordable rental are eligible for a full...
+2026-01-14 23:24:18 - DEBUG - <table><thead><tr><th>Area</th><th>Region's Rental Development Charges (DC) Deferral Programs</th><th>Rental* Installment Payments - <em>Development Charges Act, 1997</em></th></tr></thead><tbody><tr><td>Duration</td><td>3 -years or until change of use&nbsp;</td><td>5 years</td></tr><tr><td>When does deferral begin</td><td><p>Building Permit: applications Pre-January 1, 2020</p><p>Occupancy Permit or First Occupancy: applications January 1, 2020, and after</p></td><td>Occupancy Permit or First Occupancy: only applies to Applications January 1, 2020, and after</td></tr><tr><td>When are DCs paid</td><td>At end of deferral term (3 years or when the use changes)&nbsp;</td><td>&nbsp;</td></tr><tr><td>Interest rate levied</td><td>Subject to terms of deferral policies&nbsp;</td><td>&nbsp;</td></tr><tr><td>Interest start date</td><td>Subject to terms of deferral policies</td><td>Subject to the rules under the <em>Development Charges Act, 1997</em></td></tr><tr><td>Security required</td><td>Yes – Collateral mortgage, Letter of Credit or Pay-on-Demand Surety Bond</td><td>Not applicable</td></tr><tr><td>Agreement</td><td>Yes</td><td>Yes</td></tr></tbody></table>
+2026-01-14 23:24:18 - DEBUG -                        Area  ... Rental* Installment Payments - Development Charges Act, 1997
+0                  duration  ...                                            5 years          
+1  when does deferral begin  ...  occupancy permit or first occupancy only appli...          
+2         when are dcs paid  ...                                                nan          
+3      interest rate levied  ...                                                nan          
+4       interest start date  ...  subject to the rules under the development cha...          
+5         security required  ...                                     not applicable          
+6                 agreement  ...                                                yes          
+
+[7 rows x 3 columns]
+2026-01-14 23:24:18 - DEBUG - Numeric ratio: 0.2857142857142857, Match dc type: False, Match service type: False
+2026-01-14 23:24:18 - DEBUG - Type: Not Relevant
+2026-01-14 23:24:18 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr" width="96%"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$3.39</td><td style="height:18px;vertical-align:top;">$36.49</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$8.02</td><td style="height:18px;vertical-align:top;">$86.33</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$10.44</td><td style="height:18px;vertical-align:top;">$112.38</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$3.09</td><td style="height:18px;vertical-align:top;">$33.26</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$1.39</td><td style="height:18px;vertical-align:top;">$14.96</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$2.39</td><td style="height:18px;vertical-align:top;">$25.73</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$1.01</td><td style="height:18px;vertical-align:top;">$10.87</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$29.73</strong></td><td style="height:18px;vertical-align:top;"><strong>$320.02</strong></td></tr></tbody></table>
+2026-01-14 23:24:18 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 36.49
+1          wastewater  ...                                 86.33
+2               roads  ...                                112.38
+3             transit  ...                                 33.26
+4  subway torontoyork  ...                                 14.96
+5  subway yonge north  ...                                 25.73
+6             general  ...                                 10.87
+7               total  ...                                320.02
+
+[8 rows x 3 columns]
+2026-01-14 23:24:18 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:18 - DEBUG - Type: Relevant
+2026-01-14 23:24:18 - INFO - Saving table 2
+2026-01-14 23:24:18 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 36.49
+1          wastewater  ...                                 86.33
+2               roads  ...                                112.38
+3             transit  ...                                 33.26
+4  subway torontoyork  ...                                 14.96
+5  subway yonge north  ...                                 25.73
+6             general  ...                                 10.87
+7               total  ...                                320.02
+
+[8 rows x 3 columns]
+2026-01-14 23:24:18 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr" width="96%"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$3.39</td><td style="height:18px;vertical-align:top;">$36.49</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$7.13</td><td style="height:18px;vertical-align:top;">$76.75</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$10.44</td><td style="height:18px;vertical-align:top;">$112.38</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$3.09</td><td style="height:18px;vertical-align:top;">$33.26</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$1.39</td><td style="height:18px;vertical-align:top;">$14.96</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$2.39</td><td style="height:18px;vertical-align:top;">$25.73</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$1.01</td><td style="height:18px;vertical-align:top;">$10.487</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$28.84</strong></td><td style="height:18px;vertical-align:top;"><strong>$310.44</strong></td></tr></tbody></table>
+2026-01-14 23:24:18 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                36.490
+1          wastewater  ...                                76.750
+2               roads  ...                               112.380
+3             transit  ...                                33.260
+4  subway torontoyork  ...                                14.960
+5  subway yonge north  ...                                25.730
+6             general  ...                                10.487
+7               total  ...                               310.440
+
+[8 rows x 3 columns]
+2026-01-14 23:24:18 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:18 - DEBUG - Type: Relevant
+2026-01-14 23:24:18 - INFO - Saving table 3
+2026-01-14 23:24:18 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                36.490
+1          wastewater  ...                                76.750
+2               roads  ...                               112.380
+3             transit  ...                                33.260
+4  subway torontoyork  ...                                14.960
+5  subway yonge north  ...                                25.730
+6             general  ...                                10.487
+7               total  ...                               310.440
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr" width="96%"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$5.15</td><td style="height:18px;vertical-align:top;">$55.43</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$12.07</td><td style="height:18px;vertical-align:top;">$129.92</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$33.39</td><td style="height:18px;vertical-align:top;">$359.41</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$9.63</td><td style="height:18px;vertical-align:top;">$103.66</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$4.40</td><td style="height:18px;vertical-align:top;">$47.36</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$7.21</td><td style="height:18px;vertical-align:top;">$77.61</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$2.04</td><td style="height:18px;vertical-align:top;">$21.96</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$73.89</strong></td><td style="height:18px;vertical-align:top;"><strong>$795.35</strong></td></tr></tbody></table>
+2026-01-14 23:24:19 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                129.92
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                795.35
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:19 - DEBUG - Type: Relevant
+2026-01-14 23:24:19 - INFO - Saving table 4
+2026-01-14 23:24:19 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                129.92
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                795.35
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr" width="96%"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$5.15</td><td style="height:18px;vertical-align:top;">$55.43</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$7.13</td><td style="height:18px;vertical-align:top;">$76.75</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$33.39</td><td style="height:18px;vertical-align:top;">$359.41</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$9.63</td><td style="height:18px;vertical-align:top;">$103.66</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$4.40</td><td style="height:18px;vertical-align:top;">$47.36</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$7.21</td><td style="height:18px;vertical-align:top;">$77.61</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$2.04</td><td style="height:18px;vertical-align:top;">$21.96</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$68.95</strong></td><td style="height:18px;vertical-align:top;"><strong>$742.18</strong></td></tr></tbody></table>
+2026-01-14 23:24:19 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                 76.75
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                742.18
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:19 - DEBUG - Type: Relevant
+2026-01-14 23:24:19 - INFO - Saving table 5
+2026-01-14 23:24:19 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                 76.75
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                742.18
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr" width="96%"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$1.11</td><td style="height:18px;vertical-align:top;">$11.95</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$2.60</td><td style="height:18px;vertical-align:top;">$27.99</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$5.52</td><td style="height:18px;vertical-align:top;">$59.42</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$1.66</td><td style="height:18px;vertical-align:top;">$17.87</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$0.76</td><td style="height:18px;vertical-align:top;">$8.18</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$1.27</td><td style="height:18px;vertical-align:top;">$13.67</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$0.37</td><td style="height:18px;vertical-align:top;">$3.98</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$13.29</strong></td><td style="height:18px;vertical-align:top;"><strong>$143.06</strong></td></tr></tbody></table>
+2026-01-14 23:24:19 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 11.95
+1          wastewater  ...                                 27.99
+2               roads  ...                                 59.42
+3             transit  ...                                 17.87
+4  subway torontoyork  ...                                  8.18
+5  subway yonge north  ...                                 13.67
+6             general  ...                                  3.98
+7               total  ...                                143.06
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:19 - DEBUG - Type: Relevant
+2026-01-14 23:24:19 - INFO - Saving table 6
+2026-01-14 23:24:19 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 11.95
+1          wastewater  ...                                 27.99
+2               roads  ...                                 59.42
+3             transit  ...                                 17.87
+4  subway torontoyork  ...                                  8.18
+5  subway yonge north  ...                                 13.67
+6             general  ...                                  3.98
+7               total  ...                                143.06
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - <table style="height:144px;" border="1" cellpadding="4" cellspacing="0" dir="ltr"><thead><tr style="height:18px;"><th style="height:18px;">Service</th><th style="height:18px;">Per Square Foot of Gross Floor Area</th><th style="height:18px;">Per Square Metre of Gross Floor Area</th></tr></thead><tbody><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Water</strong></td><td style="height:18px;vertical-align:top;">$5.15</td><td style="height:18px;vertical-align:top;">$55.43</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Wastewater</strong></td><td style="height:18px;vertical-align:top;">$7.13</td><td style="height:18px;vertical-align:top;">$76.75</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Roads</strong></td><td style="height:18px;vertical-align:top;">$33.39</td><td style="height:18px;vertical-align:top;">$359.41</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Transit</strong></td><td style="height:18px;vertical-align:top;">$9.63</td><td style="height:18px;vertical-align:top;">$103.66</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Subway - Toronto-York</strong></td><td style="height:18px;vertical-align:top;">$4.40</td><td style="height:18px;vertical-align:top;">$47.36</td></tr><tr><td style="height:18px;vertical-align:top;"><strong>Subway - Yonge North</strong></td><td style="height:18px;vertical-align:top;">$7.21</td><td style="height:18px;vertical-align:top;">$77.61</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>General</strong></td><td style="height:18px;vertical-align:top;">$2.04</td><td style="height:18px;vertical-align:top;">$21.96</td></tr><tr style="height:18px;"><td style="height:18px;vertical-align:top;"><strong>Total</strong></td><td style="height:18px;vertical-align:top;"><strong>$68.95</strong></td><td style="height:18px;vertical-align:top;"><strong>$742.18</strong></td></tr></tbody></table>
+2026-01-14 23:24:19 - DEBUG -               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                 76.75
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                742.18
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - Numeric ratio: 0.6666666666666666, Match dc type: False, Match service type: True
+2026-01-14 23:24:19 - DEBUG - Type: Relevant
+2026-01-14 23:24:19 - INFO - Saving table 7
+2026-01-14 23:24:19 - DEBUG - Saving to Excel:               Service  ...  Per Square Metre of Gross Floor Area
+0               water  ...                                 55.43
+1          wastewater  ...                                 76.75
+2               roads  ...                                359.41
+3             transit  ...                                103.66
+4  subway torontoyork  ...                                 47.36
+5  subway yonge north  ...                                 77.61
+6             general  ...                                 21.96
+7               total  ...                                742.18
+
+[8 rows x 3 columns]
+2026-01-14 23:24:19 - DEBUG - Found 7 data from handle_tables
+2026-01-14 23:24:20 - DEBUG - Non pdfs found: {'https://www.york.ca/business/economic-and-development-services/land-development/land-development-legal-services-0', 'https://www.york.ca/york-region/local-municipalities'}
+2026-01-14 23:24:20 - DEBUG - Data found: 7
+2026-01-14 23:24:20 - DEBUG - Running scrape_mun_pages on hamilton
+2026-01-14 23:24:20 - DEBUG - Change working data to hamilton
+2026-01-14 23:24:20 - DEBUG - {'name': 'hamilton', 'dir': '/app/data/3.0/municipalities/hamilton', 'pdf': {}}
+2026-01-14 23:24:20 - DEBUG - ------------------------------
+2026-01-14 23:24:20 - INFO - Scrapping: https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/development-charges
+2026-01-14 23:24:20 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:24:20 - DEBUG - Type: Not pdf
+2026-01-14 23:24:27 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:24:27 - DEBUG - Found 44 hrefs:
+2026-01-14 23:24:27 - DEBUG - https://www.hamilton.ca/#main
+2026-01-14 23:24:28 - DEBUG - href text: Skip to main content, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:28 - DEBUG - Type: Not pdf
+2026-01-14 23:24:28 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development
+2026-01-14 23:24:28 - DEBUG - href text: Planning & Development, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:28 - DEBUG - Type: Not pdf
+2026-01-14 23:24:28 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development/development-charges-community-benefits-charges-parkland
+2026-01-14 23:24:28 - DEBUG - href text: Development Charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:28 - DEBUG - Type: Not pdf
+2026-01-14 23:24:28 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/community-benefits-charges
+2026-01-14 23:24:29 - DEBUG - href text: Community Benefits Charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:29 - DEBUG - Type: Not pdf
+2026-01-14 23:24:29 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/development-charges
+2026-01-14 23:24:29 - DEBUG - href text: Development Charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:29 - DEBUG - Type: Not pdf
+2026-01-14 23:24:29 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/parkland-dedication-fees
+2026-01-14 23:24:29 - DEBUG - href text: Parkland Dedication Fees, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:29 - DEBUG - Type: Not pdf
+2026-01-14 23:24:29 - DEBUG - https://www.hamilton.ca/build-invest-grow/planning-development/planning-applications
+2026-01-14 23:24:29 - DEBUG - href text: Planning Applications, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:29 - DEBUG - Type: Not pdf
+2026-01-14 23:24:30 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-06/development-charges-what-residents-need-to-know.pdf
+2026-01-14 23:24:30 - DEBUG - href text: Download the What Residents Need to Know Fact Sheet(PDF, 120.67 KB), content_type: application/pdf
+2026-01-14 23:24:30 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:30 - INFO - Downloading pdf: development-charges-what-residents-need-to-know.pdf
+2026-01-14 23:24:30 - DEBUG - tel:905-546-2424p4400
+2026-01-14 23:24:30 - DEBUG - Type: Not internal url
+2026-01-14 23:24:30 - DEBUG - mailto:DCRequest@hamilton.ca
+2026-01-14 23:24:30 - DEBUG - Type: Not internal url
+2026-01-14 23:24:30 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-11/24-072-office-consolidation-nov2025.pdf
+2026-01-14 23:24:30 - DEBUG - href text: Consolidated Development Charge By-Law 24-072, content_type: application/pdf
+2026-01-14 23:24:30 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:30 - INFO - Downloading pdf: 24-072-office-consolidation-nov2025.pdf
+2026-01-14 23:24:30 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:24:31 - DEBUG - href text: Development Charges Act, 1997, content_type: text/html
+2026-01-14 23:24:31 - DEBUG - Type: Not pdf
+2026-01-14 23:24:31 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-11/developmentcharges-reserves-status-report-dec31-23-FCS24043-with-appendices.pdf
+2026-01-14 23:24:31 - DEBUG - href text: Development Charges Reserves Status Report as of December 31, 2023 (FCS24043)(PDF, 1.27 MB), content_type: application/pdf
+2026-01-14 23:24:31 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:31 - ERROR - Error running handle_potential_pdf_link on https://www.hamilton.ca/sites/default/files/2024-11/developmentcharges-reserves-status-report-dec31-23-FCS24043-with-appendices.pdf: '/Info'
+2026-01-14 23:24:31 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-05/developmentcharges-reserves-status-report-dec31-22-FCS23035-consolidated.pdf
+2026-01-14 23:24:32 - DEBUG - href text: Development Charges Reserves Status Report as of December 31, 2022 (FCS23035)(PDF, 1.07 MB), content_type: application/pdf
+2026-01-14 23:24:32 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:32 - INFO - Downloading pdf: developmentcharges-reserves-status-report-dec31-22-FCS23035-consolidated.pdf
+2026-01-14 23:24:32 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-07/developmentcharges-reserves-status-report-dec31-21-FCS22040-consolidated.pdf
+2026-01-14 23:24:32 - DEBUG - href text: Development Charges Reserves Status Report as of December 31, 2021 (FCS22040)(PDF, 1.26 MB), content_type: application/pdf
+2026-01-14 23:24:32 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:33 - INFO - Downloading pdf: developmentcharges-reserves-status-report-dec31-21-FCS22040-consolidated.pdf
+2026-01-14 23:24:33 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-07/developmentcharges-reserves-status-report-dec31-20-FCS21047-consolidated.pdf
+2026-01-14 23:24:33 - DEBUG - href text: Development Charges Reserves Status Report as of December 31, 2020 (FCS21047)(PDF, 1.07 MB), content_type: application/pdf
+2026-01-14 23:24:33 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:33 - INFO - Downloading pdf: developmentcharges-reserves-status-report-dec31-20-FCS21047-consolidated.pdf
+2026-01-14 23:24:33 - DEBUG - https://www.hamilton.ca/
+2026-01-14 23:24:33 - DEBUG - href text: Rates and Information, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:33 - DEBUG - Type: Not pdf
+2026-01-14 23:24:34 - DEBUG - https://www.hamilton.ca/
+2026-01-14 23:24:34 - DEBUG - href text: Deferral Program, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:34 - DEBUG - Type: Not pdf
+2026-01-14 23:24:34 - DEBUG - https://www.hamilton.ca/
+2026-01-14 23:24:34 - DEBUG - href text: Education DC, content_type: text/html; charset=UTF-8
+2026-01-14 23:24:34 - DEBUG - Type: Not pdf
+2026-01-14 23:24:34 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-04/development-charges-pamphlet-june1-2025-May31-2026.pdf
+2026-01-14 23:24:34 - DEBUG - href text: Development Charges Information Pamphlet effective June 1, 2025 to May 31, 2026 (PDF, 3.15 MB), content_type: application/pdf
+2026-01-14 23:24:34 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:35 - INFO - Downloading pdf: development-charges-pamphlet-june1-2025-May31-2026.pdf
+2026-01-14 23:24:35 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-11/development-charges-pamphlet_1-Dec-2024-31-May-2025.pdf
+2026-01-14 23:24:35 - DEBUG - href text: Development Charges Information Pamphlet effective December 1, 2024 to May 31, … (PDF, 2.51 MB), content_type: application/pdf
+2026-01-14 23:24:35 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:35 - INFO - Downloading pdf: development-charges-pamphlet_1-Dec-2024-31-May-2025.pdf
+2026-01-14 23:24:35 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-06/development-charges-pamphlet_july062024-may312025.pdf
+2026-01-14 23:24:36 - DEBUG - href text: Development Charges Information Pamphlet effective July 6, 2024 to May 31, 2025 (PDF, 1.69 MB), content_type: application/pdf
+2026-01-14 23:24:36 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:36 - INFO - Downloading pdf: development-charges-pamphlet_july062024-may312025.pdf
+2026-01-14 23:24:36 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-06/development_charges_pamphlet_rates-july012024-july052024.pdf
+2026-01-14 23:24:36 - DEBUG - href text: Development Charges Information Pamphlet effective July 1, 2024 to July 5, 2024 (PDF, 1.69 MB), content_type: application/pdf
+2026-01-14 23:24:36 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:36 - INFO - Downloading pdf: development_charges_pamphlet_rates-july012024-july052024.pdf
+2026-01-14 23:24:37 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-05/development-charges-pamphlet-rates-june12024-jun302024.pdf
+2026-01-14 23:24:37 - DEBUG - href text: Development Charges Information Pamphlet effective June 1 to June 30, 2024 (PDF, 1.69 MB), content_type: application/pdf
+2026-01-14 23:24:37 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:37 - INFO - Downloading pdf: development-charges-pamphlet-rates-june12024-jun302024.pdf
+2026-01-14 23:24:37 - DEBUG - https://www.hamilton.ca/sites/default/files/2023-04/developmentcharges-pamphlet-Jul62023-to-Jun122024.pdf.pdf
+2026-01-14 23:24:38 - DEBUG - href text: Development Charges Rates effective July 6, 2023 to June 12, 2024 (PDF, 947.21 KB), content_type: application/pdf
+2026-01-14 23:24:38 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:38 - INFO - Downloading pdf: developmentcharges-pamphlet-Jul62023-to-Jun122024.pdf.pdf
+2026-01-14 23:24:38 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-12/developmentcharges-pamphlet-Nov282022-to-Jul52023-v2.pdf
+2026-01-14 23:24:38 - DEBUG - href text: Development Charges Rates effective November 28, 2022 to July 5, 2023 (PDF, 947.25 KB), content_type: application/pdf
+2026-01-14 23:24:38 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:38 - INFO - Downloading pdf: developmentcharges-pamphlet-Nov282022-to-Jul52023-v2.pdf
+2026-01-14 23:24:38 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-12/developmentcharges-pamphlet-Jul62022-to-Nov272022.pdf
+2026-01-14 23:24:39 - DEBUG - href text: Development Charges Rates effective July 6, 2022 to November 27, 2022 (PDF, 946.46 KB), content_type: application/pdf
+2026-01-14 23:24:39 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:39 - INFO - Downloading pdf: developmentcharges-pamphlet-Jul62022-to-Nov272022.pdf
+2026-01-14 23:24:39 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-09/developmentcharges-pamphlet-Jul62021-to-Jul52022-final.pdf
+2026-01-14 23:24:39 - DEBUG - href text: Development Charges Rates effective July 6, 2021 to July 5, 2022 (PDF, 940.44 KB), content_type: application/pdf
+2026-01-14 23:24:39 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:40 - INFO - Downloading pdf: developmentcharges-pamphlet-Jul62021-to-Jul52022-final.pdf
+2026-01-14 23:24:40 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-09/developmentcharges-pamphlet-july6-2020-to-july5-2021-updated-sept-18-2022.pdf
+2026-01-14 23:24:40 - DEBUG - href text: Development Charges Rates effective July 6, 2020 to July 5, 2021 (PDF, 936.49 KB), content_type: application/pdf
+2026-01-14 23:24:40 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:40 - INFO - Downloading pdf: developmentcharges-pamphlet-july6-2020-to-july5-2021-updated-sept-18-2022.pdf
+2026-01-14 23:24:40 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-09/developmentcharges-pamphlet-Nov82019-to-Jul52020-final.pdf
+2026-01-14 23:24:40 - DEBUG - href text: Development Charges Rates effective Nov 8, 2019 to July 5, 2020 (PDF, 927.27 KB), content_type: application/pdf
+2026-01-14 23:24:40 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:40 - INFO - Downloading pdf: developmentcharges-pamphlet-Nov82019-to-Jul52020-final.pdf
+2026-01-14 23:24:41 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-11/24-072-office-consolidation-nov2025.pdf
+2026-01-14 23:24:41 - DEBUG - href text: 2024 Development Charges Consolidated By-law 24-072, content_type: application/pdf
+2026-01-14 23:24:41 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:41 - INFO - Downloading pdf: 24-072-office-consolidation-nov2025.pdf
+2026-01-14 23:24:41 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-03/planning-development-charges-report-consolidated-2024.pdf
+2026-01-14 23:24:41 - DEBUG - href text: 2024 Development Charges Consolidated Background Study (PDF, 35.58 MB), content_type: application/pdf
+2026-01-14 23:24:41 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:46 - INFO - Downloading pdf: planning-development-charges-report-consolidated-2024.pdf
+2026-01-14 23:24:46 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-03/planning-development-charges-report-appendix-e-local-service-policies.pdf
+2026-01-14 23:24:46 - DEBUG - href text: 2024 Development Charges Background Study Appendix E - Local Service Policy (PDF, 486.03 KB), content_type: application/pdf
+2026-01-14 23:24:46 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:47 - INFO - Downloading pdf: planning-development-charges-report-appendix-e-local-service-policies.pdf
+2026-01-14 23:24:47 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-03/planning-development-charges-report-appendix-f-water-wastewater.pdf
+2026-01-14 23:24:47 - DEBUG - href text: 2024 Development Charges Background Study Appendix F - Water & Wastewater (PDF, 17.59 MB), content_type: application/pdf
+2026-01-14 23:24:47 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:49 - INFO - Downloading pdf: planning-development-charges-report-appendix-f-water-wastewater.pdf
+2026-01-14 23:24:49 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-03/planning-development-charges-report-g-stormwater.pdf
+2026-01-14 23:24:50 - DEBUG - href text: 2024 Development Charges Background Study Appendix G - Stormwater (PDF, 8.92 MB), content_type: application/pdf
+2026-01-14 23:24:50 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:51 - INFO - Downloading pdf: planning-development-charges-report-g-stormwater.pdf
+2026-01-14 23:24:51 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-03/planning-development-charges-report-appendix-h-services-related-highway-transit.pdf
+2026-01-14 23:24:51 - DEBUG - href text: 2024 Development Charges Background Study Appendix H - Services Related to a Hi… (PDF, 4.04 MB), content_type: application/pdf
+2026-01-14 23:24:51 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:52 - INFO - Downloading pdf: planning-development-charges-report-appendix-h-services-related-highway-transit.pdf
+2026-01-14 23:24:52 - DEBUG - https://www.hamilton.ca/sites/default/files/2022-04/developmentcharges-updatestudy-2021.pdf
+2026-01-14 23:24:52 - DEBUG - href text: Development Charges Update Study to DC By-law 19-142 (PDF, 1.68 MB), content_type: application/pdf
+2026-01-14 23:24:52 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:53 - INFO - Downloading pdf: developmentcharges-updatestudy-2021.pdf
+2026-01-14 23:24:53 - DEBUG - https://www.hamilton.ca/sites/default/files/2023-02/developmentcharges-backgroundstudy-2019.pdf
+2026-01-14 23:24:53 - DEBUG - href text: Development Charges Background Study - 2019 (PDF, 24.35 MB), content_type: application/pdf
+2026-01-14 23:24:53 - DEBUG - Type: Relevant pdf
+2026-01-14 23:24:57 - INFO - Downloading pdf: developmentcharges-backgroundstudy-2019.pdf
+2026-01-14 23:24:57 - DEBUG - https://www.hamilton.ca/sites/default/files/2023-02/19-142-consolidated.pdf
+2026-01-14 23:24:58 - DEBUG - href text: By-law 19-142 - Consolidated (PDF, 14.31 MB), content_type: application/pdf
+2026-01-14 23:24:58 - DEBUG - Type: Irrelevant pdf
+2026-01-14 23:25:00 - INFO - Downloading pdf: 19-142-consolidated.pdf
+2026-01-14 23:25:00 - DEBUG - https://www.hamilton.ca/sites/default/files/2023-10/developmentcharges-background-study-water-wastewater-stormwater-2011.pdf
+2026-01-14 23:25:00 - DEBUG - href text: Development Charges Background Study - 2011 (PDF, 21.55 MB), content_type: application/pdf
+2026-01-14 23:25:00 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:03 - INFO - Downloading pdf: developmentcharges-background-study-water-wastewater-stormwater-2011.pdf
+2026-01-14 23:25:03 - DEBUG - https://www.hamilton.ca/sites/default/files/2023-02/11-174-consolidation.pdf
+2026-01-14 23:25:04 - DEBUG - href text: By-law 11-174 - Consolidated (PDF, 1.05 MB), content_type: application/pdf
+2026-01-14 23:25:04 - DEBUG - Type: Irrelevant pdf
+2026-01-14 23:25:04 - INFO - Downloading pdf: 11-174-consolidation.pdf
+2026-01-14 23:25:04 - DEBUG - https://www.hamilton.ca/sites/default/files/2025-04/developmentcharges-interest-calculator-Apr152025.xlsx
+2026-01-14 23:25:05 - DEBUG - href text: Download 2025 Development Charges Interest Calculator Tool(File, 321.32 KB), content_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+2026-01-14 23:25:05 - DEBUG - Type: Not pdf
+2026-01-14 23:25:05 - DEBUG - https://www.hamilton.ca/sites/default/files/2024-01/developmentcharges-installment-declaration-form-2024.pdf
+2026-01-14 23:25:05 - DEBUG - href text: Complete Development Charge Instalment Declaration Form(PDF, 355.86 KB), content_type: application/pdf
+2026-01-14 23:25:05 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:05 - INFO - Downloading pdf: developmentcharges-installment-declaration-form-2024.pdf
+2026-01-14 23:25:05 - DEBUG - https://www.hamilton.ca/
+2026-01-14 23:25:05 - DEBUG - href text: Cookies Policy, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:05 - DEBUG - Type: Not pdf
+2026-01-14 23:25:05 - DEBUG - Found 28 data from handle_pdfs
+2026-01-14 23:25:05 - DEBUG - Running handle_tables
+2026-01-14 23:25:05 - DEBUG - Found 1 tables
+2026-01-14 23:25:06 - DEBUG - <table data-once="tables"><thead><tr><th>Situation</th><th>City DC, GO DC, Dun/Wat SAC</th><th>Education DC</th></tr></thead><tbody><tr><td>Complete application for site plan or zoning amendment was made prior to January 1, 2020</td><td>DC Pamphlet in effect at permit issuance **</td><td>DC Pamphlet in effect at permit issuance</td></tr><tr><td>Complete application for site plan or zoning amendment was made on or after January 1, 2020 and building permit is issued within 2 years of site plan approval</td><td>DC Pamphlet in effect at the later application date plus interest using the tool above to permit issuance</td><td>DC Pamphlet in effect at permit issuance</td></tr><tr><td>Complete application for site plan or zoning amendment was made on or after January 1, 2020 but the associated building permit is issued more than 2 years after site plan approval</td><td>DC Pamphlet in effect at permit issuance **</td><td>DC Pamphlet in effect at permit issuance</td></tr><tr><td>The development is not subject to a site plan or zoning amendment application</td><td>DC Pamphlet in effect at permit issuance **</td><td>DC Pamphlet in effect at permit issuance</td></tr></tbody></table>
+2026-01-14 23:25:06 - DEBUG -                                            Situation  ...                              Education DC
+0  complete application for site plan or zoning a...  ...  dc pamphlet in effect at permit issuance
+1  complete application for site plan or zoning a...  ...  dc pamphlet in effect at permit issuance
+2  complete application for site plan or zoning a...  ...  dc pamphlet in effect at permit issuance
+3  the development is not subject to a site plan ...  ...  dc pamphlet in effect at permit issuance
+
+[4 rows x 3 columns]
+2026-01-14 23:25:06 - DEBUG - Numeric ratio: 0.25, Match dc type: False, Match service type: False
+2026-01-14 23:25:06 - DEBUG - Type: Not Relevant
+2026-01-14 23:25:06 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:25:06 - DEBUG - Non pdfs found: {'https://www.hamilton.ca/#main', 'https://www.hamilton.ca/build-invest-grow/planning-development/planning-applications', 'https://www.hamilton.ca/build-invest-grow/planning-development/development-charges-community-benefits-charges-parkland', 'https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/development-charges', 'https://www.hamilton.ca/build-invest-grow/planning-development', 'https://www.hamilton.ca/', 'https://www.ontario.ca/laws/statute/97d27', 'https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/community-benefits-charges', 'https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/parkland-dedication-fees', 'https://www.hamilton.ca/sites/default/files/2025-04/developmentcharges-interest-calculator-Apr152025.xlsx'}
+2026-01-14 23:25:06 - DEBUG - Data found: 28
+2026-01-14 23:25:06 - DEBUG - Running scrape_mun_pages on mississauga
+2026-01-14 23:25:06 - DEBUG - Change working data to mississauga
+2026-01-14 23:25:06 - DEBUG - {'name': 'mississauga', 'dir': '/app/data/3.0/municipalities/mississauga', 'pdf': {}}
+2026-01-14 23:25:06 - DEBUG - ------------------------------
+2026-01-14 23:25:06 - INFO - Scrapping: https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/development-charges/development-charges-by-laws-and-rates/
+2026-01-14 23:25:06 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:25:06 - DEBUG - Type: Not pdf
+2026-01-14 23:25:13 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:25:13 - DEBUG - Found 15 hrefs:
+2026-01-14 23:25:13 - DEBUG - https://www.mississauga.ca
+2026-01-14 23:25:14 - DEBUG - href text: Home, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:14 - DEBUG - Type: Not pdf
+2026-01-14 23:25:14 - DEBUG - https://www.mississauga.ca/services-and-programs/
+2026-01-14 23:25:14 - DEBUG - href text: Services and programs, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:14 - DEBUG - Type: Not pdf
+2026-01-14 23:25:14 - DEBUG - https://www.mississauga.ca/services-and-programs/planning-and-development/
+2026-01-14 23:25:14 - DEBUG - href text: Planning and development, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:14 - DEBUG - Type: Not pdf
+2026-01-14 23:25:14 - DEBUG - https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/
+2026-01-14 23:25:14 - DEBUG - href text: Growth charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:14 - DEBUG - Type: Not pdf
+2026-01-14 23:25:15 - DEBUG - https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/development-charges/
+2026-01-14 23:25:15 - DEBUG - href text: Development charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:15 - DEBUG - Type: Not pdf
+2026-01-14 23:25:15 - DEBUG - https://www.mississauga.ca/wp-content/uploads/2025/07/21160548/Mississauga-DC-Rates-By-Service-Effective-August-1-2025-until-January-31-2026.pdf
+2026-01-14 23:25:15 - DEBUG - href text: Development charges (rates valid from August 1, 2025 until January 31, 2026), content_type: application/pdf
+2026-01-14 23:25:15 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:15 - INFO - Downloading pdf: Mississauga-DC-Rates-By-Service-Effective-August-1-2025-until-January-31-2026.pdf
+2026-01-14 23:25:15 - DEBUG - https://www.mississauga.ca/wp-content/uploads/2025/03/31100106/Development-Charges-By-law-0133-2022.pdf
+2026-01-14 23:25:15 - DEBUG - href text: City of Mississauga development charges by-law 0133-2022, amended by the OLT, content_type: application/pdf
+2026-01-14 23:25:15 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:16 - INFO - Downloading pdf: Development-Charges-By-law-0133-2022.pdf
+2026-01-14 23:25:16 - DEBUG - https://www.mississauga.ca/projects-and-strategies/city-projects/2022-development-charge-by-law-review/
+2026-01-14 23:25:16 - DEBUG - href text: 2022 DC By-law Review, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:16 - DEBUG - Type: Not pdf
+2026-01-14 23:25:16 - DEBUG - https://www.peelregion.ca/finance/development-charges.asp
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - https://www.peelregion.ca/council/bylaws/2000s/2001/by45-2001.htm
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - https://www.peelschools.org/about/planning/Pages/default.aspx
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - https://www.dpcdsb.org/about-us/planning-operations/education-development-charges
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - https://pub-mississauga.escribemeetings.com/FileStream.ashx?DocumentId=8935#page=66
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - https://peelregion.ca/sites/default/files/2024-05/develop-charge-interest-rate-policy.pdf
+2026-01-14 23:25:16 - DEBUG - href text: Development Charges Interest Rate policy, content_type: application/pdf
+2026-01-14 23:25:16 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:16 - INFO - Downloading pdf: develop-charge-interest-rate-policy.pdf
+2026-01-14 23:25:16 - DEBUG - https://peelregion.ca/by-laws/by-law-number-21-2020
+2026-01-14 23:25:16 - DEBUG - Type: Not internal url
+2026-01-14 23:25:16 - DEBUG - Found 3 data from handle_pdfs
+2026-01-14 23:25:16 - DEBUG - Running handle_tables
+2026-01-14 23:25:16 - DEBUG - Found 0 tables
+2026-01-14 23:25:16 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:25:17 - DEBUG - Non pdfs found: {'https://www.mississauga.ca', 'https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/', 'https://www.mississauga.ca/services-and-programs/', 'https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/development-charges/', 'https://www.mississauga.ca/projects-and-strategies/city-projects/2022-development-charge-by-law-review/', 'https://www.mississauga.ca/services-and-programs/planning-and-development/'}
+2026-01-14 23:25:17 - DEBUG - Data found: 3
+2026-01-14 23:25:17 - DEBUG - Running scrape_mun_pages on peelregion
+2026-01-14 23:25:17 - DEBUG - Change working data to peelregion
+2026-01-14 23:25:17 - DEBUG - {'name': 'peelregion', 'dir': '/app/data/3.0/municipalities/peelregion', 'pdf': {}}
+2026-01-14 23:25:17 - DEBUG - ------------------------------
+2026-01-14 23:25:17 - INFO - Scrapping: https://peelregion.ca/about/finance/development-charges
+2026-01-14 23:25:19 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:25:19 - DEBUG - Type: Not pdf
+2026-01-14 23:25:26 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:25:27 - DEBUG - Found 6 hrefs:
+2026-01-14 23:25:27 - DEBUG - https://peelregion.ca/#main
+2026-01-14 23:25:28 - DEBUG - href text: Skip to main content, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:28 - DEBUG - Type: Not pdf
+2026-01-14 23:25:28 - DEBUG - https://peelregion.ca/about/finance/development-charges-deferral-grant-program
+2026-01-14 23:25:30 - DEBUG - href text: Development Charges Deferral and Grant Program, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:30 - DEBUG - Type: Not pdf
+2026-01-14 23:25:30 - DEBUG - https://peelregion.ca/by-laws/by-law-number-77-2020
+2026-01-14 23:25:31 - DEBUG - href text: By-law 77-2020, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:31 - DEBUG - Type: Not pdf
+2026-01-14 23:25:31 - DEBUG - https://peelregion.ca/by-laws/by-law-number-45-2001
+2026-01-14 23:25:32 - DEBUG - href text: By-law 45-2001 (GO Transit) - Including Base Rates, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:32 - DEBUG - Type: Not pdf
+2026-01-14 23:25:32 - DEBUG - https://peelregion.ca/about/finance/interim-financial-incentives-program
+2026-01-14 23:25:34 - DEBUG - href text: Interim Financial Incentives Program, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:34 - DEBUG - Type: Not pdf
+2026-01-14 23:25:34 - DEBUG - https://web.apps.peelregion.ca/forms/s/Accessible-format-request-form
+2026-01-14 23:25:35 - DEBUG - href text: Submit this form, content_type: text/html;charset=UTF-8
+2026-01-14 23:25:35 - DEBUG - Type: Not pdf
+2026-01-14 23:25:35 - DEBUG - Found 0 data from handle_pdfs
+2026-01-14 23:25:35 - DEBUG - Running handle_tables
+2026-01-14 23:25:35 - DEBUG - Found 0 tables
+2026-01-14 23:25:35 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:25:35 - DEBUG - Non pdfs found: {'https://peelregion.ca/by-laws/by-law-number-77-2020', 'https://peelregion.ca/by-laws/by-law-number-45-2001', 'https://peelregion.ca/about/finance/interim-financial-incentives-program', 'https://web.apps.peelregion.ca/forms/s/Accessible-format-request-form', 'https://peelregion.ca/#main', 'https://peelregion.ca/about/finance/development-charges-deferral-grant-program'}
+2026-01-14 23:25:35 - DEBUG - Data found: 0
+2026-01-14 23:25:35 - INFO - No data found for https://peelregion.ca/about/finance/development-charges
+2026-01-14 23:25:35 - DEBUG - Running scrape_mun_pages on newtecumseth
+2026-01-14 23:25:35 - DEBUG - Change working data to newtecumseth
+2026-01-14 23:25:35 - DEBUG - {'name': 'newtecumseth', 'dir': '/app/data/3.0/municipalities/newtecumseth', 'pdf': {}}
+2026-01-14 23:25:35 - DEBUG - ------------------------------
+2026-01-14 23:25:35 - INFO - Scrapping: https://www.newtecumseth.ca/en/business-and-development/Development_Charges.aspx
+2026-01-14 23:25:35 - DEBUG - href text: , content_type: text/html; charset=utf-8
+2026-01-14 23:25:35 - DEBUG - Type: Not pdf
+2026-01-14 23:25:43 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:25:43 - DEBUG - Found 45 hrefs:
+2026-01-14 23:25:43 - DEBUG - https://www.newtecumseth.ca/privacy
+2026-01-14 23:25:43 - DEBUG - href text: Privacy Policy., content_type: text/html; charset=utf-8
+2026-01-14 23:25:43 - DEBUG - Type: Not pdf
+2026-01-14 23:25:44 - DEBUG - https://www.newtecumseth.ca/en/index.aspx
+2026-01-14 23:25:44 - DEBUG - href text: NEW TECUMSETH HOME, content_type: text/html; charset=utf-8
+2026-01-14 23:25:44 - DEBUG - Type: Not pdf
+2026-01-14 23:25:44 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:44 - DEBUG - href text: Decrease text size, content_type: text/html; charset=utf-8
+2026-01-14 23:25:44 - DEBUG - Type: Not pdf
+2026-01-14 23:25:44 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:44 - DEBUG - href text: Default text size, content_type: text/html; charset=utf-8
+2026-01-14 23:25:44 - DEBUG - Type: Not pdf
+2026-01-14 23:25:45 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:45 - DEBUG - href text: Increase text size, content_type: text/html; charset=utf-8
+2026-01-14 23:25:45 - DEBUG - Type: Not pdf
+2026-01-14 23:25:45 - DEBUG - javascript: PrintScreen();
+2026-01-14 23:25:45 - DEBUG - Type: Not internal url
+2026-01-14 23:25:45 - DEBUG - javascript: void(0);
+2026-01-14 23:25:45 - DEBUG - Type: Not internal url
+2026-01-14 23:25:45 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Development-Charges/Town-of-New-Tecumseth-DC-Background-Study---Consolidated-July-2023.pdf
+2026-01-14 23:25:45 - DEBUG - href text: Development Charge Background Study, content_type: application/pdf
+2026-01-14 23:25:45 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:46 - INFO - Downloading pdf: Town-of-New-Tecumseth-DC-Background-Study---Consolidated-July-2023.pdf
+2026-01-14 23:25:46 - DEBUG - https://www.newtecumseth.ca/en/resources/2021-166---Development-Charges.pdf
+2026-01-14 23:25:46 - DEBUG - href text: By-law 2021-166, content_type: application/pdf
+2026-01-14 23:25:46 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:46 - INFO - Downloading pdf: 2021-166---Development-Charges.pdf
+2026-01-14 23:25:46 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Development-Charges/2026-DC-Rate-schedule---Effective-Jan-01-2026.pdf
+2026-01-14 23:25:47 - DEBUG - href text: Development Charge Rates, content_type: application/pdf
+2026-01-14 23:25:47 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:47 - INFO - Downloading pdf: 2026-DC-Rate-schedule---Effective-Jan-01-2026.pdf
+2026-01-14 23:25:47 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Development-Charges/Development-Charge-Brochure---Jan-1-2026.pdf
+2026-01-14 23:25:47 - DEBUG - href text: Development Charge Pamphlet, content_type: application/pdf
+2026-01-14 23:25:47 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:47 - INFO - Downloading pdf: Development-Charge-Brochure---Jan-1-2026.pdf
+2026-01-14 23:25:47 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Development-Charges/Development-Charge-Brochure---Oct-30-2025.pdf
+2026-01-14 23:25:47 - DEBUG - href text:  , content_type: application/pdf
+2026-01-14 23:25:47 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:48 - INFO - Downloading pdf: Development-Charge-Brochure---Oct-30-2025.pdf
+2026-01-14 23:25:48 - DEBUG - https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810013502&pickMembers%5B0%5D=2.8&cubeTimeFrame.startMonth=01&cubeTimeFrame.startYear=2022&referencePeriods=20220101%2C20220101
+2026-01-14 23:25:48 - DEBUG - Type: Not internal url
+2026-01-14 23:25:48 - DEBUG - https://www.simcoe.ca/dpt/fin/charges
+2026-01-14 23:25:49 - DEBUG - href text: County of Simcoe, content_type: text/html; charset=UTF-8
+2026-01-14 23:25:49 - DEBUG - Type: Not pdf
+2026-01-14 23:25:49 - DEBUG - https://www.scdsb.on.ca/about/capital_planning/education_development_charges
+2026-01-14 23:25:50 - DEBUG - href text: Simcoe County District School Board , content_type: text/html; charset=utf-8
+2026-01-14 23:25:50 - DEBUG - Type: Not pdf
+2026-01-14 23:25:50 - DEBUG - https://www.smcdsb.on.ca/our_board/planning/education_development_charge_review
+2026-01-14 23:25:51 - DEBUG - href text:  Simcoe Muskoka Catholic District School Board, content_type: text/html; charset=utf-8
+2026-01-14 23:25:51 - DEBUG - Type: Not pdf
+2026-01-14 23:25:51 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Treasurer-Statement/2024---DC-Statement.pdf
+2026-01-14 23:25:52 - DEBUG - href text: 2024 Statement of the Treasurer, content_type: application/pdf
+2026-01-14 23:25:52 - DEBUG - Type: Relevant pdf
+2026-01-14 23:25:52 - INFO - Downloading pdf: 2024---DC-Statement.pdf
+2026-01-14 23:25:52 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:52 - DEBUG - href text:  How much are development charges to build a home on full Town services?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:52 - DEBUG - Type: Not pdf
+2026-01-14 23:25:52 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:52 - DEBUG - href text: How much are development charges to build a home that is not on Town water and wastewater?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:52 - DEBUG - Type: Not pdf
+2026-01-14 23:25:52 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:53 - DEBUG - href text: When are development charges payable?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:53 - DEBUG - Type: Not pdf
+2026-01-14 23:25:53 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:53 - DEBUG - href text:  Who can I contact to inquire about development charges?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:53 - DEBUG - Type: Not pdf
+2026-01-14 23:25:53 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:53 - DEBUG - href text:  What information do I need to supply when inquiring about development charges?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:53 - DEBUG - Type: Not pdf
+2026-01-14 23:25:53 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:54 - DEBUG - href text:  Will I receive a development charge credit for a structure being demolished?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:54 - DEBUG - Type: Not pdf
+2026-01-14 23:25:54 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:54 - DEBUG - href text:  What documentation can be provided to support that the structure was occupiable at time of demolition?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:54 - DEBUG - Type: Not pdf
+2026-01-14 23:25:54 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:54 - DEBUG - href text: What was the new legislation pertaining to developments that came into effect on or after January 1st, 2020?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:54 - DEBUG - Type: Not pdf
+2026-01-14 23:25:54 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:55 - DEBUG - href text:  
+
+Is interest charged?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:55 - DEBUG - Type: Not pdf
+2026-01-14 23:25:55 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:55 - DEBUG - href text:  
+
+If providing a security how much security is required?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:55 - DEBUG - Type: Not pdf
+2026-01-14 23:25:55 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:55 - DEBUG - href text:  
+
+When does interest start?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:55 - DEBUG - Type: Not pdf
+2026-01-14 23:25:55 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:25:56 - DEBUG - href text:  
+
+Can payments be deferred?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:56 - DEBUG - Type: Not pdf
+2026-01-14 23:25:56 - DEBUG - https://www.youtube.com/watch?v=kf_2j9a2iOs
+2026-01-14 23:25:56 - DEBUG - href text: What are Development Charges?, content_type: text/html; charset=utf-8
+2026-01-14 23:25:56 - DEBUG - Type: Not pdf
+2026-01-14 23:25:56 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:25:56 - DEBUG - href text: Development Charges Act, 1997, content_type: text/html
+2026-01-14 23:25:56 - DEBUG - Type: Not pdf
+2026-01-14 23:25:57 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:25:57 - DEBUG - href text:  , content_type: text/html
+2026-01-14 23:25:57 - DEBUG - Type: Not pdf
+2026-01-14 23:25:57 - DEBUG - https://www.newtecumseth.ca/en/resources/Finance/Development-Charges/Town-of-New-Tecumseth-DC-Background-Study---Consolidated-July-2023.pdf
+2026-01-14 23:25:58 - DEBUG - href text: Hemson Background Study, content_type: application/pdf
+2026-01-14 23:25:58 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:00 - INFO - Downloading pdf: Town-of-New-Tecumseth-DC-Background-Study---Consolidated-July-2023.pdf
+2026-01-14 23:26:00 - DEBUG - https://www.newtecumseth.ca/en/resources/2021-166---Development-Charges.pdf
+2026-01-14 23:26:00 - DEBUG - href text: Town of New Tecumseth - Development Charge By-Law 2021-166, content_type: application/pdf
+2026-01-14 23:26:00 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:00 - INFO - Downloading pdf: 2021-166---Development-Charges.pdf
+2026-01-14 23:26:00 - DEBUG - https://www.newtecumseth.ca/en/business-and-development/resources/Development-Charge-Interest-Policy.pdf
+2026-01-14 23:26:01 - DEBUG - href text: Town of New Tecumseth - Interest Policy #FI-POL-001-2020, content_type: application/pdf
+2026-01-14 23:26:01 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:01 - INFO - Downloading pdf: Development-Charge-Interest-Policy.pdf
+2026-01-14 23:26:01 - DEBUG - https://www.simcoe.ca/dpt/fin/charges
+2026-01-14 23:26:02 - DEBUG - href text: County of Simcoe, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:02 - DEBUG - Type: Not pdf
+2026-01-14 23:26:02 - DEBUG - https://www.scdsb.on.ca/about/capital_planning/education_development_charges
+2026-01-14 23:26:02 - DEBUG - href text: Simcoe County District School Board, content_type: text/html; charset=utf-8
+2026-01-14 23:26:02 - DEBUG - Type: Not pdf
+2026-01-14 23:26:02 - DEBUG - https://www.smcdsb.on.ca/our_board/planning/education_development_charge_review
+2026-01-14 23:26:03 - DEBUG - href text: Simcoe County Muskoka District School Board, content_type: text/html; charset=utf-8
+2026-01-14 23:26:03 - DEBUG - Type: Not pdf
+2026-01-14 23:26:03 - DEBUG - https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810013502&pickMembers%5B0%5D=2.8&cubeTimeFrame.startMonth=01&cubeTimeFrame.startYear=2022&referencePeriods=20220101%2C20220101
+2026-01-14 23:26:03 - DEBUG - Type: Not internal url
+2026-01-14 23:26:03 - DEBUG - tel://7054353900
+2026-01-14 23:26:03 - DEBUG - Type: Not internal url
+2026-01-14 23:26:03 - DEBUG - tel://9057290057
+2026-01-14 23:26:03 - DEBUG - Type: Not internal url
+2026-01-14 23:26:03 - DEBUG - tel://7054352873
+2026-01-14 23:26:03 - DEBUG - Type: Not internal url
+2026-01-14 23:26:03 - DEBUG - javascript:emailContactV2('XPlUsx4PKny5lA5HE5QXroiX9NaYweQuAleQuAl');
+2026-01-14 23:26:03 - DEBUG - Type: Not internal url
+2026-01-14 23:26:04 - DEBUG - http://maps.google.com/maps?f=d&source=s_d&daddr=24 Tupper St. W., Alliston Ontario, Canada L9R 1H2
+2026-01-14 23:26:04 - DEBUG - Type: Not internal url
+2026-01-14 23:26:04 - DEBUG - https://www.newtecumseth.ca/
+2026-01-14 23:26:04 - DEBUG - href text: Subscribe to this Page, content_type: text/html; charset=utf-8
+2026-01-14 23:26:04 - DEBUG - Type: Not pdf
+2026-01-14 23:26:04 - DEBUG - Found 9 data from handle_pdfs
+2026-01-14 23:26:04 - DEBUG - Running handle_tables
+2026-01-14 23:26:04 - DEBUG - Found 0 tables
+2026-01-14 23:26:04 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:26:04 - DEBUG - Non pdfs found: {'https://www.newtecumseth.ca/privacy', 'https://www.newtecumseth.ca/', 'https://www.smcdsb.on.ca/our_board/planning/education_development_charge_review', 'https://www.newtecumseth.ca/en/index.aspx', 'https://www.youtube.com/watch?v=kf_2j9a2iOs', 'https://www.simcoe.ca/dpt/fin/charges', 'https://www.scdsb.on.ca/about/capital_planning/education_development_charges', 'https://www.ontario.ca/laws/statute/97d27'}
+2026-01-14 23:26:04 - DEBUG - Data found: 9
+2026-01-14 23:26:04 - DEBUG - Running scrape_mun_pages on barrie
+2026-01-14 23:26:04 - DEBUG - Change working data to barrie
+2026-01-14 23:26:04 - DEBUG - {'name': 'barrie', 'dir': '/app/data/3.0/municipalities/barrie', 'pdf': {}}
+2026-01-14 23:26:04 - DEBUG - ------------------------------
+2026-01-14 23:26:04 - INFO - Scrapping: https://www.barrie.ca/planning-building-infrastructure/development-planning/development-charges
+2026-01-14 23:26:05 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:26:05 - DEBUG - Type: Not pdf
+2026-01-14 23:26:09 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:26:09 - DEBUG - Found 21 hrefs:
+2026-01-14 23:26:09 - DEBUG - https://www.barrie.ca/node/830-archived
+2026-01-14 23:26:09 - DEBUG - href text: Learn about cookies, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:09 - DEBUG - Type: Not pdf
+2026-01-14 23:26:09 - DEBUG - https://www.barrie.ca/#main-content
+2026-01-14 23:26:10 - DEBUG - href text: Skip to main content, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:10 - DEBUG - Type: Not pdf
+2026-01-14 23:26:10 - DEBUG - https://www.barrie.ca/#main-menu-wrapper
+2026-01-14 23:26:10 - DEBUG - href text: Skip to main menu, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:10 - DEBUG - Type: Not pdf
+2026-01-14 23:26:10 - DEBUG - https://www.barrie.ca/#footer
+2026-01-14 23:26:10 - DEBUG - href text: Skip to footer, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:10 - DEBUG - Type: Not pdf
+2026-01-14 23:26:10 - DEBUG - https://www.barrie.ca/alerts/significant-winter-weather-event
+2026-01-14 23:26:11 - DEBUG - href text: Significant Weather Event Declared, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:11 - DEBUG - Type: Not pdf
+2026-01-14 23:26:11 - DEBUG - https://www.barrie.ca/alerts/emergency
+2026-01-14 23:26:11 - DEBUG - href text: State of Emergency to Address Encampments, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:11 - DEBUG - Type: Not pdf
+2026-01-14 23:26:11 - DEBUG - https://www.barrie.ca/alerts/significant-winter-weather-event
+2026-01-14 23:26:12 - DEBUG - href text: Significant Weather Event Declared, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:12 - DEBUG - Type: Not pdf
+2026-01-14 23:26:12 - DEBUG - https://www.barrie.ca/alerts/emergency
+2026-01-14 23:26:12 - DEBUG - href text: State of Emergency to Address Encampments, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:12 - DEBUG - Type: Not pdf
+2026-01-14 23:26:12 - DEBUG - https://www.barrie.ca/alerts/significant-winter-weather-event
+2026-01-14 23:26:12 - DEBUG - href text: Significant Weather Event Declared, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:13 - DEBUG - Type: Not pdf
+2026-01-14 23:26:13 - DEBUG - https://www.barrie.ca/alerts/emergency
+2026-01-14 23:26:13 - DEBUG - href text: State of Emergency to Address Encampments, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:13 - DEBUG - Type: Not pdf
+2026-01-14 23:26:13 - DEBUG - https://www.barrie.ca/government/policies-laws/laws-listing/development-charges-law
+2026-01-14 23:26:14 - DEBUG - href text: Development Charges By-law, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:14 - DEBUG - Type: Not pdf
+2026-01-14 23:26:14 - DEBUG - https://www.barrie.ca/media/10382
+2026-01-14 23:26:15 - DEBUG - href text: Development Charges Background Study, content_type: application/pdf
+2026-01-14 23:26:15 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:15 - DEBUG - Updating file name from 10382 to Barrie-DC-Background-Study.pdf
+2026-01-14 23:26:22 - INFO - Downloading pdf: Barrie-DC-Background-Study.pdf
+2026-01-14 23:26:22 - DEBUG - https://www.scdsb.on.ca/about/capital_planning/education_development_charges
+2026-01-14 23:26:23 - DEBUG - href text: SCDSB Education Development Charge By-law, content_type: text/html; charset=utf-8
+2026-01-14 23:26:23 - DEBUG - Type: Not pdf
+2026-01-14 23:26:23 - DEBUG - https://www.smcdsb.on.ca/our_board/planning/education_development_charge_review
+2026-01-14 23:26:23 - DEBUG - href text: SMCDSB Education Development Charges By-law, content_type: text/html; charset=utf-8
+2026-01-14 23:26:23 - DEBUG - Type: Not pdf
+2026-01-14 23:26:23 - DEBUG - https://www.barrie.ca/DevelopmentChargeDeferralPolicy
+2026-01-14 23:26:24 - DEBUG - href text: Development Charge Deferral Policy, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:24 - DEBUG - Type: Not pdf
+2026-01-14 23:26:24 - DEBUG - https://www.barrie.ca/DevelopmentChargesBrochure.pdf
+2026-01-14 23:26:25 - DEBUG - href text: Development Charges Brochure: Summary of Development Charges By-law 2023-074, content_type: application/pdf
+2026-01-14 23:26:25 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:25 - DEBUG - Updating file name from DevelopmentChargesBrochure.pdf to City-Wide-Development-Charges-Summary-of-By-law-2023-074.pdf
+2026-01-14 23:26:25 - INFO - Downloading pdf: City-Wide-Development-Charges-Summary-of-By-law-2023-074.pdf
+2026-01-14 23:26:25 - DEBUG - https://www.barrie.ca/government/policies-laws/laws-listing/development-charges-law
+2026-01-14 23:26:25 - DEBUG - href text: Development Charges By-law, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:25 - DEBUG - Type: Not pdf
+2026-01-14 23:26:25 - DEBUG - https://www.barrie.ca/government/policies-laws/laws-listing/cash-lieu-parks-purposes-law
+2026-01-14 23:26:26 - DEBUG - href text: Cash in Lieu for Parks Purposes By-law, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:26 - DEBUG - Type: Not pdf
+2026-01-14 23:26:26 - DEBUG - https://www.barrie.ca/government/policies-laws/laws-listing/community-benefits-charges-law
+2026-01-14 23:26:27 - DEBUG - href text: Community Benefits Charges By-law, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:27 - DEBUG - Type: Not pdf
+2026-01-14 23:26:27 - DEBUG - https://www.barrie.ca/planning-building-infrastructure/development/development-charges/development-charges-calculator
+2026-01-14 23:26:28 - DEBUG - href text: Development Charges Calculator, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:28 - DEBUG - Type: Not pdf
+2026-01-14 23:26:28 - DEBUG - https://www.barrie.ca/government/policies-laws/corporate-policies/development-charge-deferral-policy
+2026-01-14 23:26:28 - DEBUG - href text: Development Charge Deferral Policy, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:28 - DEBUG - Type: Not pdf
+2026-01-14 23:26:28 - DEBUG - Found 2 data from handle_pdfs
+2026-01-14 23:26:28 - DEBUG - Running handle_tables
+2026-01-14 23:26:28 - DEBUG - Found 0 tables
+2026-01-14 23:26:28 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:26:28 - DEBUG - Non pdfs found: {'https://www.barrie.ca/node/830-archived', 'https://www.barrie.ca/#footer', 'https://www.barrie.ca/alerts/emergency', 'https://www.barrie.ca/government/policies-laws/laws-listing/community-benefits-charges-law', 'https://www.barrie.ca/planning-building-infrastructure/development/development-charges/development-charges-calculator', 'https://www.smcdsb.on.ca/our_board/planning/education_development_charge_review', 'https://www.barrie.ca/government/policies-laws/corporate-policies/development-charge-deferral-policy', 'https://www.barrie.ca/#main-content', 'https://www.barrie.ca/DevelopmentChargeDeferralPolicy', 'https://www.barrie.ca/alerts/significant-winter-weather-event', 'https://www.scdsb.on.ca/about/capital_planning/education_development_charges', 'https://www.barrie.ca/government/policies-laws/laws-listing/cash-lieu-parks-purposes-law', 'https://www.barrie.ca/#main-menu-wrapper', 'https://www.barrie.ca/government/policies-laws/laws-listing/development-charges-law'}
+2026-01-14 23:26:28 - DEBUG - Data found: 2
+2026-01-14 23:26:28 - DEBUG - Running scrape_mun_pages on markham
+2026-01-14 23:26:28 - DEBUG - Change working data to markham
+2026-01-14 23:26:28 - DEBUG - {'name': 'markham', 'dir': '/app/data/3.0/municipalities/markham', 'pdf': {}}
+2026-01-14 23:26:28 - DEBUG - ------------------------------
+2026-01-14 23:26:28 - INFO - Scrapping: https://www.markham.ca/economic-development-business/planning-development-services/development-charges
+2026-01-14 23:26:28 - DEBUG - href text: , content_type: text/html; charset=UTF-8
+2026-01-14 23:26:28 - DEBUG - Type: Not pdf
+2026-01-14 23:26:37 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:26:37 - DEBUG - Found 15 hrefs:
+2026-01-14 23:26:37 - DEBUG - https://www.markham.ca/#main-content
+2026-01-14 23:26:37 - DEBUG - href text: Skip to main content, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:37 - DEBUG - Type: Not pdf
+2026-01-14 23:26:37 - DEBUG - https://www.markham.ca/economic-development-business/bids-tenders
+2026-01-14 23:26:39 - DEBUG - href text: Bids & Tenders, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:39 - DEBUG - Type: Not pdf
+2026-01-14 23:26:39 - DEBUG - https://www.markham.ca/economic-development-business/building-permits
+2026-01-14 23:26:39 - DEBUG - href text: Building Permits, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:39 - DEBUG - Type: Not pdf
+2026-01-14 23:26:39 - DEBUG - https://markhambusiness.ca/
+2026-01-14 23:26:40 - DEBUG - href text: Economic Development, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:40 - DEBUG - Type: Not pdf
+2026-01-14 23:26:40 - DEBUG - https://www.markham.ca/economic-development-business/planning-development-services
+2026-01-14 23:26:40 - DEBUG - href text: Planning & Development Services, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:40 - DEBUG - Type: Not pdf
+2026-01-14 23:26:41 - DEBUG - https://markhambusiness.ca/helping-businesses/small-business-services
+2026-01-14 23:26:41 - DEBUG - href text: Small Business Help, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:41 - DEBUG - Type: Not pdf
+2026-01-14 23:26:41 - DEBUG - https://www.markham.ca/economic-development-business/sponsorships-partnerships-advertising
+2026-01-14 23:26:43 - DEBUG - href text: Sponsorships, Partnerships & Advertising, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:43 - DEBUG - Type: Not pdf
+2026-01-14 23:26:43 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:26:43 - DEBUG - href text: Development Charges Act, 1997, content_type: text/html
+2026-01-14 23:26:43 - DEBUG - Type: Not pdf
+2026-01-14 23:26:43 - DEBUG - https://www.markham.ca/#AboutDevelopmentCharges
+2026-01-14 23:26:44 - DEBUG - href text: About Development Charges, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:44 - DEBUG - Type: Not pdf
+2026-01-14 23:26:44 - DEBUG - https://www.markham.ca/#CurrentDevelopmentChargeRates
+2026-01-14 23:26:44 - DEBUG - href text: Current Development Charge Rates, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:44 - DEBUG - Type: Not pdf
+2026-01-14 23:26:44 - DEBUG - https://www.markham.ca/#DevelopmentChargeByLaws
+2026-01-14 23:26:44 - DEBUG - href text: Development Charge By-Laws, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:44 - DEBUG - Type: Not pdf
+2026-01-14 23:26:45 - DEBUG - https://www.markham.ca/#BackgroundStudies
+2026-01-14 23:26:45 - DEBUG - href text: Background Studies, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:45 - DEBUG - Type: Not pdf
+2026-01-14 23:26:45 - DEBUG - https://www.markham.ca/#AdditionalInformation
+2026-01-14 23:26:45 - DEBUG - href text: Additional Information, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:45 - DEBUG - Type: Not pdf
+2026-01-14 23:26:45 - DEBUG - https://www.markham.ca/#ContactInformation
+2026-01-14 23:26:46 - DEBUG - href text: Contact Information, content_type: text/html; charset=UTF-8
+2026-01-14 23:26:46 - DEBUG - Type: Not pdf
+2026-01-14 23:26:46 - DEBUG - https://vue.comm100.com/chatwindow.aspx?siteId=1000070&planId=cbb6279f-8dec-4bcd-a7b2-7ec1d3944c2f
+2026-01-14 23:26:46 - DEBUG - Type: Not internal url
+2026-01-14 23:26:46 - DEBUG - Found 0 data from handle_pdfs
+2026-01-14 23:26:46 - DEBUG - Running handle_tables
+2026-01-14 23:26:46 - DEBUG - Found 4 tables
+2026-01-14 23:26:46 - DEBUG - <table><thead><tr><th>Residential<br>&nbsp;</th><th>Single/Semi<br>&nbsp;</th><th>Multiple Dwelling Unit<br>&nbsp;</th><th>Large Apt. (≥700 sq.ft.)<br>&nbsp;</th><th>Small Apt. (&lt;700 sq.ft.)<br>&nbsp;</th></tr></thead><tbody><tr><td>City Wide Hard<br>&nbsp;</td><td>$41,890</td><td>$32,473</td><td>$25,555</td><td>$17,953</td></tr><tr><td>City Wide Soft<br>&nbsp;</td><td>$36,117</td><td>$28,000</td><td>$22,037</td><td>$15,482</td></tr><tr><td>York Region Hard<br>&nbsp;</td><td>$68,018</td><td>$56,589</td><td>$43,917</td><td>$28,562</td></tr><tr><td>York Region General<br>&nbsp;</td><td>$24,816</td><td>$20,647</td><td>$16,022</td><td>$10,420</td></tr><tr><td>Go Transit<br>&nbsp;</td><td>$446</td><td>$350</td><td>$258</td><td>$163</td></tr><tr><td>Public School<br>&nbsp;</td><td>$7,678</td><td>$7,678</td><td>$7,678</td><td>$7,678</td></tr><tr><td>Separate School<br>&nbsp;</td><td>$872</td><td>$872</td><td>$872</td><td>$872</td></tr><tr><td>Total Unit Costs<br>&nbsp;</td><td>$179,837</td><td>$146,609</td><td>$116,339</td><td>$81,130</td></tr></tbody></table>
+2026-01-14 23:26:46 - DEBUG -            Residential  ...  Small Apt. (<700 sq.ft.)
+0       city wide hard  ...                     17953
+1       city wide soft  ...                     15482
+2     york region hard  ...                     28562
+3  york region general  ...                     10420
+4           go transit  ...                       163
+5        public school  ...                      7678
+6      separate school  ...                       872
+7     total unit costs  ...                     81130
+
+[8 rows x 5 columns]
+2026-01-14 23:26:46 - DEBUG - Numeric ratio: 0.8, Match dc type: False, Match service type: True
+2026-01-14 23:26:46 - DEBUG - Type: Relevant
+2026-01-14 23:26:46 - INFO - Saving table 1
+2026-01-14 23:26:46 - DEBUG - Saving to Excel:            Residential  ...  Small Apt. (<700 sq.ft.)
+0       city wide hard  ...                     17953
+1       city wide soft  ...                     15482
+2     york region hard  ...                     28562
+3  york region general  ...                     10420
+4           go transit  ...                       163
+5        public school  ...                      7678
+6      separate school  ...                       872
+7     total unit costs  ...                     81130
+
+[8 rows x 5 columns]
+2026-01-14 23:26:46 - DEBUG - <table><thead><tr><th>Non-Residential<br>&nbsp;</th><th>Industrial Office Institutional (IOI)<br>&nbsp;</th><th>Retail<br>&nbsp;</th><th>Hotel<br>&nbsp;</th><th>Mixed Use Retail<br>&nbsp;</th><th>Mixed Use IOI<br>&nbsp;</th></tr></thead><tbody><tr><td>City Wide Hard</td><td>$232.67</td><td>$289.99</td><td>$289.99</td><td>$141.29</td><td>$141.29</td></tr><tr><td>City Wide Soft</td><td>$25.06</td><td>$31.29</td><td>$31.29</td><td>$15.01</td><td>$15.01</td></tr><tr><td>York Region</td><td>$320.02</td><td>$795.35</td><td>$143.06</td><td>$795.35</td><td>$320.02</td></tr><tr><td>Public School</td><td>$14.53</td><td>$14.53</td><td>$14.53</td><td>$14.53</td><td>$14.53</td></tr><tr><td>Separate School</td><td>$2.91</td><td>$2.91</td><td>$2.91</td><td>$2.91</td><td>$2.91</td></tr><tr><td>Total GFA Based Rate</td><td>$595.19</td><td>$1,134.07</td><td>$481.78</td><td>$969.09</td><td>$493.76</td></tr></tbody></table>
+2026-01-14 23:26:46 - DEBUG -         Non-Residential  ...  Mixed Use IOI
+0        city wide hard  ...         141.29
+1        city wide soft  ...          15.01
+2           york region  ...         320.02
+3         public school  ...          14.53
+4       separate school  ...           2.91
+5  total gfa based rate  ...         493.76
+
+[6 rows x 6 columns]
+2026-01-14 23:26:46 - DEBUG - Numeric ratio: 0.8333333333333334, Match dc type: False, Match service type: True
+2026-01-14 23:26:46 - DEBUG - Type: Relevant
+2026-01-14 23:26:46 - INFO - Saving table 2
+2026-01-14 23:26:46 - DEBUG - Saving to Excel:         Non-Residential  ...  Mixed Use IOI
+0        city wide hard  ...         141.29
+1        city wide soft  ...          15.01
+2           york region  ...         320.02
+3         public school  ...          14.53
+4       separate school  ...           2.91
+5  total gfa based rate  ...         493.76
+
+[6 rows x 6 columns]
+2026-01-14 23:26:46 - DEBUG - <table><thead><tr><th>Area Specific<br>&nbsp;</th><th>Area No.<br>&nbsp;</th><th>Rate<br>&nbsp;</th><th>By-Law No.<br>&nbsp;</th></tr></thead><tbody><tr><td>Yonge Steeles Corridor</td><td>1B</td><td>$1,965,638</td><td>2022-51</td></tr><tr><td>Armadale</td><td>5</td><td>$11,866</td><td>2022-52</td></tr><tr><td>Armadale NE</td><td>7</td><td>$20,752</td><td>2022-53</td></tr><tr><td>PD 1-7</td><td>9</td><td>$986,896</td><td>2022-54</td></tr><tr><td>Rodick / Miller Road Planning District</td><td>17</td><td>$887,965</td><td>2022-55</td></tr><tr><td>Mount Joy</td><td>23</td><td>$232,194</td><td>2022-56</td></tr><tr><td>South Unionville - Helen Avenue</td><td>42A-1</td><td>$236,553</td><td>2022-57</td></tr><tr><td>Markham Centre</td><td>42B</td><td>$10,713</td><td>2022-58</td></tr><tr><td>Markham Centre - Clegg</td><td>42B-2</td><td>$226,506</td><td>2022-59</td></tr><tr><td>Markham Centre - Hotel</td><td>42B-4</td><td>$1,200,103</td><td>2022-60</td></tr><tr><td>Markham Centre - South Highway 7</td><td>42B-6</td><td>$1,657,066</td><td>2022-61</td></tr><tr><td>Markham Centre - Sciberras</td><td>42B-8</td><td>$1,996,205</td><td>2022-62</td></tr><tr><td>Markham Centre - East Precinct</td><td>42B-9</td><td>$316,742</td><td>2022-63</td></tr><tr><td>Cathedral</td><td>46</td><td>$12,758</td><td>2022-64</td></tr><tr><td>York Downs</td><td>47B</td><td>$10,998</td><td>2022-65</td></tr><tr><td>404 North Employment Lands</td><td>49</td><td>$24,338</td><td>2022-66</td></tr><tr><td>Future Urban Area</td><td>50A</td><td>$15,831</td><td>2022-67</td></tr><tr><td>Future Urban Area -&nbsp;Employment Block</td><td>50A-1</td><td>$155,181</td><td>2022-68</td></tr><tr><td>Future Urban Area - Robinson Glen</td><td>50A-2</td><td>$23,246</td><td>2022-69</td></tr><tr><td>Future Urban Area -&nbsp;Berczy Glen Block</td><td>50A-3</td><td>$273,395</td><td>2022-70</td></tr><tr><td>Future Urban Area - Angus Glen Block</td><td>50A-4</td><td>$94,192</td><td>2022-71</td></tr><tr><td>Future Urban Area - Robinson Glen - South Block</td><td>50A-5</td><td>$64,626</td><td>2022-72</td></tr></tbody></table>
+2026-01-14 23:26:47 - DEBUG -                                   Area Specific Area No.     Rate  By-Law No.
+0                        yonge steeles corridor       1b  1965638      202251
+1                                      armadale        5    11866      202252
+2                                   armadale ne        7    20752      202253
+3                                         pd 17        9   986896      202254
+4          rodick miller road planning district       17   887965      202255
+5                                     mount joy       23   232194      202256
+6                 south unionville helen avenue     42a1   236553      202257
+7                                markham centre      42b    10713      202258
+8                          markham centre clegg     42b2   226506      202259
+9                          markham centre hotel     42b4  1200103      202260
+10               markham centre south highway 7     42b6  1657066      202261
+11                     markham centre sciberras     42b8  1996205      202262
+12                 markham centre east precinct     42b9   316742      202263
+13                                    cathedral       46    12758      202264
+14                                   york downs      47b    10998      202265
+15                   404 north employment lands       49    24338      202266
+16                            future urban area      50a    15831      202267
+17           future urban area employment block     50a1   155181      202268
+18              future urban area robinson glen     50a2    23246      202269
+19          future urban area berczy glen block     50a3   273395      202270
+20           future urban area angus glen block     50a4    94192      202271
+21  future urban area robinson glen south block     50a5    64626      202272
+2026-01-14 23:26:47 - DEBUG - Numeric ratio: 0.7840909090909091, Match dc type: False, Match service type: True
+2026-01-14 23:26:47 - DEBUG - Type: Relevant
+2026-01-14 23:26:47 - INFO - Saving table 3
+2026-01-14 23:26:47 - DEBUG - Saving to Excel:                                   Area Specific Area No.     Rate  By-Law No.
+0                        yonge steeles corridor       1b  1965638      202251
+1                                      armadale        5    11866      202252
+2                                   armadale ne        7    20752      202253
+3                                         pd 17        9   986896      202254
+4          rodick miller road planning district       17   887965      202255
+5                                     mount joy       23   232194      202256
+6                 south unionville helen avenue     42a1   236553      202257
+7                                markham centre      42b    10713      202258
+8                          markham centre clegg     42b2   226506      202259
+9                          markham centre hotel     42b4  1200103      202260
+10               markham centre south highway 7     42b6  1657066      202261
+11                     markham centre sciberras     42b8  1996205      202262
+12                 markham centre east precinct     42b9   316742      202263
+13                                    cathedral       46    12758      202264
+14                                   york downs      47b    10998      202265
+15                   404 north employment lands       49    24338      202266
+16                            future urban area      50a    15831      202267
+17           future urban area employment block     50a1   155181      202268
+18              future urban area robinson glen     50a2    23246      202269
+19          future urban area berczy glen block     50a3   273395      202270
+20           future urban area angus glen block     50a4    94192      202271
+21  future urban area robinson glen south block     50a5    64626      202272
+2026-01-14 23:26:47 - DEBUG - <table><thead><tr><th>Area Number</th><th>Area Name</th><th>By-law</th></tr></thead><tbody><tr><td>&nbsp;</td><td>City Wide Hard Services</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-49.pdf" target="_blank" data-entity-type="file" data-entity-uuid="3fbda2c8-697a-4885-8534-721f712a8acc" data-entity-substitution="file" title="2022-49.pdf">2022-49</a></td></tr><tr><td>&nbsp;</td><td>City Wide Soft Services</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-50.pdf" target="_blank" data-entity-type="file" data-entity-uuid="4d00f452-a4b7-46b4-abd3-fa649da5cf79" data-entity-substitution="file" title="2022-50.pdf">2022-50</a></td></tr><tr><td>1B</td><td>Yonge Steeles Corridor</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-51.pdf" target="_blank" data-entity-type="file" data-entity-uuid="5fed3e88-206a-44d8-9217-63ccf6a357fb" data-entity-substitution="file" title="2022-51.pdf">2022-51</a></td></tr><tr><td>5</td><td>Armadale</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-52.pdf" target="_blank" data-entity-type="file" data-entity-uuid="490ed574-4b84-4545-a807-c1deedc62076" data-entity-substitution="file" title="2022-52.pdf">2022-52</a></td></tr><tr><td>7</td><td>Armadale NE</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-53.pdf" target="_blank" data-entity-type="file" data-entity-uuid="4f9b083f-b7cf-428a-bc3e-bb7b196573d8" data-entity-substitution="file" title="2022-53.pdf">2022-53</a></td></tr><tr><td>9</td><td>PD 1-7</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-54.pdf" target="_blank" data-entity-type="file" data-entity-uuid="65aa3534-537c-416c-a7d9-cee79cd4b6ec" data-entity-substitution="file" title="2022-54.pdf">2022-54</a></td></tr><tr><td>17</td><td>Rodick/Miller Road Planning District</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-55.pdf" target="_blank" data-entity-type="file" data-entity-uuid="4915a37c-32c0-4129-9ccd-07d6f2f86b8c" data-entity-substitution="file" title="2022-55.pdf">2022-55</a></td></tr><tr><td>23</td><td>Mount Joy</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-56.pdf" target="_blank" data-entity-type="file" data-entity-uuid="93085554-915f-4248-b10c-446114f92e7a" data-entity-substitution="file" title="2022-56.pdf">2022-56</a></td></tr><tr><td>42A-1</td><td>Markham Centre — South Unionville — Helen Avenue</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-57.pdf" target="_blank" data-entity-type="file" data-entity-uuid="a3f81801-e90f-4eee-a8d6-58c8bd574390" data-entity-substitution="file" title="2022-57.pdf">2022-57</a></td></tr><tr><td>42B</td><td>Markham Centre</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-58.pdf" target="_blank" data-entity-type="file" data-entity-uuid="e4c4e33e-383b-478b-877f-5ca9c759238f" data-entity-substitution="file" title="2022-58.pdf">2022-58</a></td></tr><tr><td>42B-2</td><td>Markham Centre — Clegg</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-59.pdf" target="_blank" data-entity-type="file" data-entity-uuid="fb33f0b5-9708-443c-b80b-f6b417c13558" data-entity-substitution="file" title="2022-59.pdf">2022-59</a></td></tr><tr><td>42B-4</td><td>Markham Centre — Hotel</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-60.pdf" target="_blank" data-entity-type="file" data-entity-uuid="4bed584e-7c7a-4045-9f5a-751dd55e8105" data-entity-substitution="file" title="2022-60.pdf">2022-60</a></td></tr><tr><td>42B-6</td><td>Markham Centre — South Highway 7</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-61.pdf" target="_blank" data-entity-type="file" data-entity-uuid="170262f2-8a12-4303-84ee-3e16803dbb03" data-entity-substitution="file" title="2022-61.pdf">2022-61</a></td></tr><tr><td>42B-8</td><td>Markham Centre — Sciberras</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-62.pdf" target="_blank" data-entity-type="file" data-entity-uuid="00844521-290e-41a2-b978-fd27d037c219" data-entity-substitution="file" title="2022-62.pdf">2022-62</a></td></tr><tr><td>42B-9</td><td>Markham Centre — East Precinct</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-63.pdf" target="_blank" data-entity-type="file" data-entity-uuid="13613fd5-9f79-4bf4-94f4-b3c9ca7e7e6b" data-entity-substitution="file" title="2022-63.pdf">2022-63</a></td></tr><tr><td>46</td><td>Cathedral</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-64.pdf" target="_blank" data-entity-type="file" data-entity-uuid="eccbd7f7-7993-4c4f-9167-fd251bb62983" data-entity-substitution="file" title="2022-64.pdf">2022-64</a></td></tr><tr><td>47B</td><td>York Downs</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-65.pdf" target="_blank" data-entity-type="file" data-entity-uuid="51edb1ec-5be0-4021-a765-1a7051f63062" data-entity-substitution="file" title="2022-65.pdf">2022-65</a></td></tr><tr><td>49</td><td>404 North</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-66.pdf" target="_blank" data-entity-type="file" data-entity-uuid="19031993-745e-40fc-a395-03b2388ec7a0" data-entity-substitution="file" title="2022-66.pdf">2022-66</a></td></tr><tr><td>50A</td><td>Future Urban Area</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-67.pdf" target="_blank" data-entity-type="file" data-entity-uuid="54d8dbdd-9bbd-42b2-9a56-0f46f543eea5" data-entity-substitution="file" title="2022-67.pdf">2022-67</a></td></tr><tr><td>50A-1</td><td>Future Urban Area <span>—</span>&nbsp;Employment Block</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-68.pdf" target="_blank" data-entity-type="file" data-entity-uuid="83c3f3b2-99e6-428f-a415-780b212b1468" data-entity-substitution="file" title="2022-68.pdf">2022-68</a></td></tr><tr><td>50A-2</td><td>Future Urban Area — Robinson Glen</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-69.pdf" target="_blank" data-entity-type="file" data-entity-uuid="f1c71dc0-1ffc-4b9c-b86e-d374d285b35f" data-entity-substitution="file" title="2022-69.pdf">2022-69</a></td></tr><tr><td>50A-3</td><td>Future Urban Area — Berczy Glen Block</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-70.pdf" target="_blank" data-entity-type="file" data-entity-uuid="67649788-4633-434d-97bb-dfbc91cb605e" data-entity-substitution="file" title="2022-70.pdf">2022-70</a></td></tr><tr><td>50A-4</td><td>Future Urban Area — Angus Glen Block</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-71.pdf" target="_blank" data-entity-type="file" data-entity-uuid="5140f62a-e401-4a20-9d18-4adca6a0d308" data-entity-substitution="file" title="2022-71.pdf">2022-71</a></td></tr><tr><td>50A-5</td><td>Future Urban Area — Robinson Glen <span>—</span>&nbsp;South Block&nbsp;</td><td><a href="/sites/default/files/about-city-markham/by-laws/Development%20Charges%20By-law/2022-72.pdf" target="_blank" data-entity-type="file" data-entity-uuid="bb20e18e-f8e6-4ec2-a3cd-d341bd86fb4a" data-entity-substitution="file" title="2022-72.pdf">2022-72</a></td></tr></tbody></table>
+2026-01-14 23:26:47 - DEBUG -    Area Number                                     Area Name  By-law
+0          nan                       city wide hard services  202249
+1          nan                       city wide soft services  202250
+2           1b                        yonge steeles corridor  202251
+3            5                                      armadale  202252
+4            7                                   armadale ne  202253
+5            9                                         pd 17  202254
+6           17           rodickmiller road planning district  202255
+7           23                                     mount joy  202256
+8         42a1  markham centre south unionville helen avenue  202257
+9          42b                                markham centre  202258
+10        42b2                          markham centre clegg  202259
+11        42b4                          markham centre hotel  202260
+12        42b6                markham centre south highway 7  202261
+13        42b8                      markham centre sciberras  202262
+14        42b9                  markham centre east precinct  202263
+15          46                                     cathedral  202264
+16         47b                                    york downs  202265
+17          49                                     404 north  202266
+18         50a                             future urban area  202267
+19        50a1            future urban area employment block  202268
+20        50a2               future urban area robinson glen  202269
+21        50a3           future urban area berczy glen block  202270
+22        50a4            future urban area angus glen block  202271
+23        50a5   future urban area robinson glen south block  202272
+2026-01-14 23:26:47 - DEBUG - Numeric ratio: 0.6805555555555556, Match dc type: False, Match service type: True
+2026-01-14 23:26:47 - DEBUG - Type: Relevant
+2026-01-14 23:26:47 - INFO - Saving table 4
+2026-01-14 23:26:47 - DEBUG - Saving to Excel:    Area Number                                     Area Name  By-law
+0          nan                       city wide hard services  202249
+1          nan                       city wide soft services  202250
+2           1b                        yonge steeles corridor  202251
+3            5                                      armadale  202252
+4            7                                   armadale ne  202253
+5            9                                         pd 17  202254
+6           17           rodickmiller road planning district  202255
+7           23                                     mount joy  202256
+8         42a1  markham centre south unionville helen avenue  202257
+9          42b                                markham centre  202258
+10        42b2                          markham centre clegg  202259
+11        42b4                          markham centre hotel  202260
+12        42b6                markham centre south highway 7  202261
+13        42b8                      markham centre sciberras  202262
+14        42b9                  markham centre east precinct  202263
+15          46                                     cathedral  202264
+16         47b                                    york downs  202265
+17          49                                     404 north  202266
+18         50a                             future urban area  202267
+19        50a1            future urban area employment block  202268
+20        50a2               future urban area robinson glen  202269
+21        50a3           future urban area berczy glen block  202270
+22        50a4            future urban area angus glen block  202271
+23        50a5   future urban area robinson glen south block  202272
+2026-01-14 23:26:47 - DEBUG - Found 4 data from handle_tables
+2026-01-14 23:26:47 - DEBUG - Non pdfs found: {'https://www.markham.ca/#AboutDevelopmentCharges', 'https://www.markham.ca/economic-development-business/bids-tenders', 'https://www.markham.ca/#DevelopmentChargeByLaws', 'https://www.markham.ca/economic-development-business/building-permits', 'https://www.markham.ca/#CurrentDevelopmentChargeRates', 'https://www.markham.ca/economic-development-business/planning-development-services', 'https://www.markham.ca/#BackgroundStudies', 'https://www.markham.ca/#AdditionalInformation', 'https://www.markham.ca/#ContactInformation', 'https://www.ontario.ca/laws/statute/97d27', 'https://markhambusiness.ca/helping-businesses/small-business-services', 'https://markhambusiness.ca/', 'https://www.markham.ca/#main-content', 'https://www.markham.ca/economic-development-business/sponsorships-partnerships-advertising'}
+2026-01-14 23:26:47 - DEBUG - Data found: 4
+2026-01-14 23:26:47 - DEBUG - Running scrape_mun_pages on oakville
+2026-01-14 23:26:47 - DEBUG - Change working data to oakville
+2026-01-14 23:26:47 - DEBUG - {'name': 'oakville', 'dir': '/app/data/3.0/municipalities/oakville', 'pdf': {}}
+2026-01-14 23:26:47 - DEBUG - ------------------------------
+2026-01-14 23:26:47 - INFO - Scrapping: https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/
+2026-01-14 23:26:47 - DEBUG - href text: , content_type: text/html; charset=utf-8
+2026-01-14 23:26:47 - DEBUG - Type: Not pdf
+2026-01-14 23:26:55 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:26:56 - DEBUG - Found 40 hrefs:
+2026-01-14 23:26:56 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:26:56 - DEBUG - href text: Development Charges Act, 1997, S.O. 1997, c. 27, content_type: text/html
+2026-01-14 23:26:56 - DEBUG - Type: Not pdf
+2026-01-14 23:26:56 - DEBUG - https://www.oakville.ca/getmedia/53c46280-043b-4e5d-a155-4debed86eaa8/town-hall-2022-development-charges-background-study.pdf
+2026-01-14 23:26:56 - DEBUG - href text: 2022 Development Charges Background Study, content_type: application/pdf
+2026-01-14 23:26:56 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:56 - DEBUG - Updating file name from town-hall-2022-development-charges-background-study.pdf to town-hall-2022-development-charges-background-study.pdf
+2026-01-14 23:26:58 - INFO - Downloading pdf: town-hall-2022-development-charges-background-study.pdf
+2026-01-14 23:26:58 - DEBUG - https://www.oakville.ca/getmedia/ff90a878-d2ff-4f48-b68c-f1c6e24322a8/finance-development-charges-pamphlet.pdf
+2026-01-14 23:26:58 - DEBUG - href text: Development Charges Information Pamphlet, content_type: application/pdf
+2026-01-14 23:26:58 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:58 - DEBUG - Updating file name from finance-development-charges-pamphlet.pdf to finance-development-charges-pamphlet.pdf
+2026-01-14 23:26:58 - INFO - Downloading pdf: finance-development-charges-pamphlet.pdf
+2026-01-14 23:26:58 - DEBUG - https://www.youtube.com/watch?v=e4VgOzUO-rY
+2026-01-14 23:26:58 - DEBUG - href text: Development Charges Explained (Video), content_type: text/html; charset=utf-8
+2026-01-14 23:26:58 - DEBUG - Type: Not pdf
+2026-01-14 23:26:58 - DEBUG - https://www.oakville.ca/getmedia/d15098bb-593e-4778-a2aa-8a70a4d71606/town-hall-development-charges-education-rates.pdf
+2026-01-14 23:26:58 - DEBUG - href text: Education rate schedule, content_type: application/pdf
+2026-01-14 23:26:58 - DEBUG - Type: Relevant pdf
+2026-01-14 23:26:58 - DEBUG - Updating file name from town-hall-development-charges-education-rates.pdf to town-hall-development-charges-education-rates.pdf
+2026-01-14 23:26:58 - INFO - Downloading pdf: town-hall-development-charges-education-rates.pdf
+2026-01-14 23:26:59 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/development-charge-historical-rates/
+2026-01-14 23:26:59 - DEBUG - href text: Development Charge Historical Rates, content_type: text/html; charset=utf-8
+2026-01-14 23:26:59 - DEBUG - Type: Not pdf
+2026-01-14 23:26:59 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:26:59 - DEBUG - href text: 1, content_type: text/html; charset=utf-8
+2026-01-14 23:26:59 - DEBUG - Type: Not pdf
+2026-01-14 23:27:00 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:00 - DEBUG - href text: 2, content_type: text/html; charset=utf-8
+2026-01-14 23:27:00 - DEBUG - Type: Not pdf
+2026-01-14 23:27:00 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:00 - DEBUG - href text: 3, content_type: text/html; charset=utf-8
+2026-01-14 23:27:00 - DEBUG - Type: Not pdf
+2026-01-14 23:27:00 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:01 - DEBUG - href text: 4, content_type: text/html; charset=utf-8
+2026-01-14 23:27:01 - DEBUG - Type: Not pdf
+2026-01-14 23:27:01 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:01 - DEBUG - href text: 5, content_type: text/html; charset=utf-8
+2026-01-14 23:27:01 - DEBUG - Type: Not pdf
+2026-01-14 23:27:01 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:02 - DEBUG - href text: 6, content_type: text/html; charset=utf-8
+2026-01-14 23:27:02 - DEBUG - Type: Not pdf
+2026-01-14 23:27:02 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:02 - DEBUG - href text: 7, content_type: text/html; charset=utf-8
+2026-01-14 23:27:02 - DEBUG - Type: Not pdf
+2026-01-14 23:27:02 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:03 - DEBUG - href text: 8, content_type: text/html; charset=utf-8
+2026-01-14 23:27:03 - DEBUG - Type: Not pdf
+2026-01-14 23:27:03 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:03 - DEBUG - href text: 9, content_type: text/html; charset=utf-8
+2026-01-14 23:27:03 - DEBUG - Type: Not pdf
+2026-01-14 23:27:03 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:04 - DEBUG - href text: 10, content_type: text/html; charset=utf-8
+2026-01-14 23:27:04 - DEBUG - Type: Not pdf
+2026-01-14 23:27:04 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:04 - DEBUG - href text: 11, content_type: text/html; charset=utf-8
+2026-01-14 23:27:04 - DEBUG - Type: Not pdf
+2026-01-14 23:27:04 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:04 - DEBUG - href text: 12, content_type: text/html; charset=utf-8
+2026-01-14 23:27:05 - DEBUG - Type: Not pdf
+2026-01-14 23:27:05 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:05 - DEBUG - href text: 13, content_type: text/html; charset=utf-8
+2026-01-14 23:27:05 - DEBUG - Type: Not pdf
+2026-01-14 23:27:05 - DEBUG - https://www.oakville.ca/
+2026-01-14 23:27:05 - DEBUG - href text: 14, content_type: text/html; charset=utf-8
+2026-01-14 23:27:05 - DEBUG - Type: Not pdf
+2026-01-14 23:27:06 - DEBUG - mailto:DevelopmentCharges@halton.ca
+2026-01-14 23:27:06 - DEBUG - Type: Not internal url
+2026-01-14 23:27:06 - DEBUG - mailto:edc@hdsb.ca
+2026-01-14 23:27:06 - DEBUG - Type: Not internal url
+2026-01-14 23:27:06 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/
+2026-01-14 23:27:06 - DEBUG - href text: Budget & Finances, content_type: text/html; charset=utf-8
+2026-01-14 23:27:06 - DEBUG - Type: Not pdf
+2026-01-14 23:27:06 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/asset-management/
+2026-01-14 23:27:07 - DEBUG - href text: Asset Management, content_type: text/html; charset=utf-8
+2026-01-14 23:27:07 - DEBUG - Type: Not pdf
+2026-01-14 23:27:07 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/compliance-requests/
+2026-01-14 23:27:08 - DEBUG - href text: Compliance Requests, content_type: text/html; charset=utf-8
+2026-01-14 23:27:08 - DEBUG - Type: Not pdf
+2026-01-14 23:27:08 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/financial-planning/
+2026-01-14 23:27:09 - DEBUG - href text: Financial Planning, content_type: text/html; charset=utf-8
+2026-01-14 23:27:09 - DEBUG - Type: Not pdf
+2026-01-14 23:27:09 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/
+2026-01-14 23:27:10 - DEBUG - href text: Growth Infrastructure Financing Tools, content_type: text/html; charset=utf-8
+2026-01-14 23:27:10 - DEBUG - Type: Not pdf
+2026-01-14 23:27:10 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/
+2026-01-14 23:27:11 - DEBUG - href text: Development Charges, content_type: text/html; charset=utf-8
+2026-01-14 23:27:11 - DEBUG - Type: Not pdf
+2026-01-14 23:27:11 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/development-charge-historical-rates/
+2026-01-14 23:27:11 - DEBUG - href text: Development Charge Historical Rates, content_type: text/html; charset=utf-8
+2026-01-14 23:27:11 - DEBUG - Type: Not pdf
+2026-01-14 23:27:11 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/development-related-securities-and-deposits/
+2026-01-14 23:27:11 - DEBUG - href text: Development Related Securities and Deposits, content_type: text/html; charset=utf-8
+2026-01-14 23:27:11 - DEBUG - Type: Not pdf
+2026-01-14 23:27:11 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/community-benefits-charge/
+2026-01-14 23:27:12 - DEBUG - href text: Community Benefits Charge, content_type: text/html; charset=utf-8
+2026-01-14 23:27:12 - DEBUG - Type: Not pdf
+2026-01-14 23:27:12 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/parkland-dedication/
+2026-01-14 23:27:12 - DEBUG - href text: Parkland Dedication, content_type: text/html; charset=utf-8
+2026-01-14 23:27:12 - DEBUG - Type: Not pdf
+2026-01-14 23:27:12 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/growth-funding-tools-annual-reports/
+2026-01-14 23:27:13 - DEBUG - href text: Growth Funding Tools Annual Reports, content_type: text/html; charset=utf-8
+2026-01-14 23:27:13 - DEBUG - Type: Not pdf
+2026-01-14 23:27:13 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/rates-fees/
+2026-01-14 23:27:13 - DEBUG - href text: Rates & Fees, content_type: text/html; charset=utf-8
+2026-01-14 23:27:13 - DEBUG - Type: Not pdf
+2026-01-14 23:27:13 - DEBUG - https://www.ontario.ca/laws/statute/97d27
+2026-01-14 23:27:13 - DEBUG - href text: Development Charges Act, 1997, content_type: text/html
+2026-01-14 23:27:13 - DEBUG - Type: Not pdf
+2026-01-14 23:27:13 - DEBUG - https://www.ontario.ca/laws/regulation/980082
+2026-01-14 23:27:14 - DEBUG - href text: Ontario Regulation 82/98, content_type: text/html
+2026-01-14 23:27:14 - DEBUG - Type: Not pdf
+2026-01-14 23:27:14 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/
+2026-01-14 23:27:14 - DEBUG - href text: Growth infrastructure financing tools
+Learn about financial tools used to recover costs from development.
+Go to the Growth Infrastructure Financing Tools page., content_type: text/html; charset=utf-8
+2026-01-14 23:27:14 - DEBUG - Type: Not pdf
+2026-01-14 23:27:15 - DEBUG - https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/growth-funding-tools-annual-reports/
+2026-01-14 23:27:15 - DEBUG - href text: DC Annual Reports
+
+Review historical Development Charge Annual Reports.
+
+Go to the Development Charge Annual Reports page, content_type: text/html; charset=utf-8
+2026-01-14 23:27:15 - DEBUG - Type: Not pdf
+2026-01-14 23:27:15 - DEBUG - mailto:developmentfinance@oakville.ca
+2026-01-14 23:27:15 - DEBUG - Type: Not internal url
+2026-01-14 23:27:15 - DEBUG - https://www.oakville.ca/town-hall/policies-procedures/privacy-legal/
+2026-01-14 23:27:16 - DEBUG - href text: Privacy & Legal, content_type: text/html; charset=utf-8
+2026-01-14 23:27:16 - DEBUG - Type: Not pdf
+2026-01-14 23:27:16 - DEBUG - Found 3 data from handle_pdfs
+2026-01-14 23:27:16 - DEBUG - Running handle_tables
+2026-01-14 23:27:16 - DEBUG - Found 1 tables
+2026-01-14 23:27:16 - DEBUG - <table class="ui-datepicker-calendar"><thead><tr><th scope="col" class="ui-datepicker-week-end"><span title="Sunday">Su</span></th><th scope="col"><span title="Monday">Mo</span></th><th scope="col"><span title="Tuesday">Tu</span></th><th scope="col"><span title="Wednesday">We</span></th><th scope="col"><span title="Thursday">Th</span></th><th scope="col"><span title="Friday">Fr</span></th><th scope="col" class="ui-datepicker-week-end"><span title="Saturday">Sa</span></th></tr></thead><tbody><tr><td class=" ui-datepicker-week-end ui-datepicker-other-month ui-datepicker-unselectable ui-state-disabled">&nbsp;</td><td class=" ui-datepicker-other-month ui-datepicker-unselectable ui-state-disabled">&nbsp;</td><td class=" ui-datepicker-other-month ui-datepicker-unselectable ui-state-disabled">&nbsp;</td><td class=" ui-datepicker-other-month ui-datepicker-unselectable ui-state-disabled">&nbsp;</td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">1</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">2</a></td><td class=" ui-datepicker-week-end " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">3</a></td></tr><tr><td class=" ui-datepicker-week-end " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">4</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">5</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">6</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">7</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">8</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">9</a></td><td class=" ui-datepicker-week-end " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">10</a></td></tr><tr><td class=" ui-datepicker-week-end " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">11</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">12</a></td><td class=" " data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default" href="#">13</a></td><td class=" ui-datepicker-days-cell-over  ui-datepicker-current-day ui-datepicker-today" data-handler="selectDay" data-event="click" data-month="0" data-year="2026"><a class="ui-state-default ui-state-highlight ui-state-active ui-state-hover" href="#">14</a></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">15</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">16</span></td><td class=" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">17</span></td></tr><tr><td class=" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">18</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">19</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">20</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">21</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">22</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">23</span></td><td class=" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">24</span></td></tr><tr><td class=" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">25</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">26</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">27</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">28</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">29</span></td><td class=" ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">30</span></td><td class=" ui-datepicker-week-end ui-datepicker-unselectable ui-state-disabled "><span class="ui-state-default">31</span></td></tr></tbody></table>
+2026-01-14 23:27:16 - DEBUG -      Su    Mo    Tu    We  Th  Fr  Sa
+0   nan   nan   nan   nan   1   2   3
+1   4.0   5.0   6.0   7.0   8   9  10
+2  11.0  12.0  13.0  14.0  15  16  17
+3  18.0  19.0  20.0  21.0  22  23  24
+4  25.0  26.0  27.0  28.0  29  30  31
+2026-01-14 23:27:16 - DEBUG - Numeric ratio: 0.8857142857142857, Match dc type: False, Match service type: False
+2026-01-14 23:27:16 - DEBUG - Type: Not Relevant
+2026-01-14 23:27:16 - DEBUG - Found 0 data from handle_tables
+2026-01-14 23:27:16 - DEBUG - Non pdfs found: {'https://www.oakville.ca/town-hall/budget-finances/rates-fees/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/growth-funding-tools-annual-reports/', 'https://www.oakville.ca/town-hall/budget-finances/compliance-requests/', 'https://www.oakville.ca/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/development-related-securities-and-deposits/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/community-benefits-charge/', 'https://www.ontario.ca/laws/statute/97d27', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/', 'https://www.oakville.ca/town-hall/policies-procedures/privacy-legal/', 'https://www.ontario.ca/laws/regulation/980082', 'https://www.oakville.ca/town-hall/budget-finances/financial-planning/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/development-charge-historical-rates/', 'https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/parkland-dedication/', 'https://www.oakville.ca/town-hall/budget-finances/asset-management/', 'https://www.youtube.com/watch?v=e4VgOzUO-rY', 'https://www.oakville.ca/town-hall/budget-finances/'}
+2026-01-14 23:27:16 - DEBUG - Data found: 3
+2026-01-14 23:27:16 - DEBUG - Running scrape_mun_pages on innisfil
+2026-01-14 23:27:16 - DEBUG - Change working data to innisfil
+2026-01-14 23:27:16 - DEBUG - {'name': 'innisfil', 'dir': '/app/data/3.0/municipalities/innisfil', 'pdf': {}}
+2026-01-14 23:27:16 - DEBUG - ------------------------------
+2026-01-14 23:27:16 - INFO - Scrapping: https://innisfil.ca/en/building-and-development/development-charges.aspx
+2026-01-14 23:27:17 - DEBUG - href text: , content_type: text/html; charset=utf-8
+2026-01-14 23:27:17 - DEBUG - Type: Not pdf
+2026-01-14 23:27:25 - DEBUG - Runnin handle_pdfs
+2026-01-14 23:27:25 - DEBUG - Found 40 hrefs:
+2026-01-14 23:27:25 - DEBUG - https://innisfil.ca/Privacy/
+2026-01-14 23:27:25 - DEBUG - href text: Privacy Policy., content_type: text/html; charset=utf-8
+2026-01-14 23:27:25 - DEBUG - Type: Not pdf
+2026-01-14 23:27:25 - DEBUG - https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&amp;SDDS=2317
+2026-01-14 23:27:25 - DEBUG - Type: Not internal url
+2026-01-14 23:27:25 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/2025.10.30-DC-Pamphlet-(Non-IDAG).pdf
+2026-01-14 23:27:26 - DEBUG - href text: DC Rate Pamphlet - Developments not subject to the Innisfil Developers Allocation Group Agreement, content_type: application/pdf
+2026-01-14 23:27:26 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:26 - INFO - Downloading pdf: 2025.10.30-DC-Pamphlet-(Non-IDAG).pdf
+2026-01-14 23:27:26 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/2025.10.30-DC-Pamphlet-(IDAG).pdf
+2026-01-14 23:27:35 - DEBUG - href text: DC Rate Pamphlet - Developments subject to the Innisfil Developers Allocation Group Agreement, content_type: application/pdf
+2026-01-14 23:27:35 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:35 - INFO - Downloading pdf: 2025.10.30-DC-Pamphlet-(IDAG).pdf
+2026-01-14 23:27:35 - DEBUG - https://innisfil.ca/Modules/contact/search.aspx?s=qnZKVWj2TwxmReA7ftpPxweQuAleQuAl
+2026-01-14 23:27:36 - DEBUG - href text: contact us, content_type: text/html; charset=utf-8
+2026-01-14 23:27:36 - DEBUG - Type: Not pdf
+2026-01-14 23:27:36 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/Notice-of-DC-By-Law-Passage.pdf
+2026-01-14 23:27:36 - DEBUG - href text: Notice of Development Charges By-Law Passage (Nov 2023), content_type: application/pdf
+2026-01-14 23:27:36 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:36 - INFO - Downloading pdf: Notice-of-DC-By-Law-Passage.pdf
+2026-01-14 23:27:36 - DEBUG - https://innisfil.ca/Notice-of-DC-By-Law-Passage_13Feb2025-(ID-869886).pdf
+2026-01-14 23:27:37 - DEBUG - href text: Notice of Development Charges By-Law Passage (Feb 2025), content_type: application/pdf
+2026-01-14 23:27:37 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:38 - INFO - Downloading pdf: Notice-of-DC-By-Law-Passage_13Feb2025-(ID-869886).pdf
+2026-01-14 23:27:38 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/DSR-151-23-2023-Development-Charges-(DC)-Background-Study-and-By-laws---Pdf.pdf
+2026-01-14 23:27:38 - DEBUG - href text: Staff Report - 2023 Development Charges (DC) Background Study and By-laws, content_type: application/pdf
+2026-01-14 23:27:38 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:46 - INFO - Downloading pdf: DSR-151-23-2023-Development-Charges-(DC)-Background-Study-and-By-laws---Pdf.pdf
+2026-01-14 23:27:46 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/DSR-018-25-2024-Development-Charges-Amendment-Background-Study_-Wastewater-Treatment-Plant-_-By-law---Pdf.pdf
+2026-01-14 23:27:46 - DEBUG - href text: Staff Report - 2024 Development Charges (DC) Amendment Background Study: Wastewater Treatment Plant and By-law (Feb 2025), content_type: application/pdf
+2026-01-14 23:27:46 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:48 - INFO - Downloading pdf: DSR-018-25-2024-Development-Charges-Amendment-Background-Study_-Wastewater-Treatment-Plant-_-By-law---Pdf.pdf
+2026-01-14 23:27:48 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/By-law-096-23-DC-General-Services-effective-1Jan23-signed.pdf
+2026-01-14 23:27:49 - DEBUG - href text: By-law No. 096-23 - General Services, content_type: application/pdf
+2026-01-14 23:27:49 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:49 - INFO - Downloading pdf: By-law-096-23-DC-General-Services-effective-1Jan23-signed.pdf
+2026-01-14 23:27:49 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/By-law-097-23-DC-Roads-and-Related-effective-01Jan24-signed.pdf
+2026-01-14 23:27:50 - DEBUG - href text: By-law No. 097-23 - Roads and Related Services, content_type: application/pdf
+2026-01-14 23:27:50 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:50 - INFO - Downloading pdf: By-law-097-23-DC-Roads-and-Related-effective-01Jan24-signed.pdf
+2026-01-14 23:27:50 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/By-law-098-23-DC-Water-and-Wastewater-Linear-effective-01Jan24-signed.pdf
+2026-01-14 23:27:50 - DEBUG - href text: By-law No. 098-23 - Water Distribution and Wastewater Collection Services, content_type: application/pdf
+2026-01-14 23:27:50 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:50 - INFO - Downloading pdf: By-law-098-23-DC-Water-and-Wastewater-Linear-effective-01Jan24-signed.pdf
+2026-01-14 23:27:50 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/By-law-101-23-DC-Water-Plant-Infrastructure-effective-01Jan24-signed.pdf
+2026-01-14 23:27:50 - DEBUG - href text: By-law No. 101-23 - Water Supply and Treatment Service (Plant), content_type: application/pdf
+2026-01-14 23:27:50 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:51 - INFO - Downloading pdf: By-law-101-23-DC-Water-Plant-Infrastructure-effective-01Jan24-signed.pdf
+2026-01-14 23:27:51 - DEBUG - https://innisfil.ca/en/my-government/resources/Documents/By-law-094-24-signed.pdf
+2026-01-14 23:27:51 - DEBUG - href text: By-Law No. 094-24 – Amendment to 096-23 – General Services, content_type: application/pdf
+2026-01-14 23:27:51 - DEBUG - Type: Irrelevant pdf
+2026-01-14 23:27:51 - INFO - Downloading pdf: By-law-094-24-signed.pdf
+2026-01-14 23:27:51 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/By-law-013-25-signed.pdf
+2026-01-14 23:27:51 - DEBUG - href text: By-law No. 013-25 - Wastewater Treatment Service (Plant), content_type: application/pdf
+2026-01-14 23:27:51 - DEBUG - Type: Irrelevant pdf
+2026-01-14 23:27:51 - INFO - Downloading pdf: By-law-013-25-signed.pdf
+2026-01-14 23:27:52 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/CP.7.1.12---Development-Charge-Interest-Policy.pdf
+2026-01-14 23:27:52 - DEBUG - href text: Development Charge Interest Policy, content_type: application/pdf
+2026-01-14 23:27:52 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:52 - INFO - Downloading pdf: CP.7.1.12---Development-Charge-Interest-Policy.pdf
+2026-01-14 23:27:52 - DEBUG - https://innisfil.ca/en/building-and-development/Innisfil---2024-DC-Amendment-WWTP-Study-Report-13Dec2024-(ID-858740).pdf
+2026-01-14 23:27:52 - DEBUG - href text: 2024 Development Charges Amendment Background Study: Wastewater Treatment Plant, content_type: application/pdf
+2026-01-14 23:27:52 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:52 - INFO - Downloading pdf: Innisfil---2024-DC-Amendment-WWTP-Study-Report-13Dec2024-(ID-858740).pdf
+2026-01-14 23:27:52 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/Innisfil---2023-DC-Background-Study_08Jan24.pdf
+2026-01-14 23:27:52 - DEBUG - href text: 2023 Development Charges Background Study, content_type: application/pdf
+2026-01-14 23:27:52 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:53 - INFO - Downloading pdf: Innisfil---2023-DC-Background-Study_08Jan24.pdf
+2026-01-14 23:27:54 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/2021.09.23-Draft-Development-Charges-Amendment-Background-Study-for-Online-ID-603829.pdf
+2026-01-14 23:27:54 - DEBUG - href text: 2021 Development Charges Amendment Background Study , content_type: application/pdf
+2026-01-14 23:27:54 - DEBUG - Type: Relevant pdf
+2026-01-14 23:27:58 - INFO - Downloading pdf: 2021.09.23-Draft-Development-Charges-Amendment-Background-Study-for-Online-ID-603829.pdf
+2026-01-14 23:27:58 - DEBUG - https://innisfil.ca/en/building-and-development/resources/Documents/InnisfilDC2018StaffConsolidationReport.pdf
+2026-01-14 23:27:58 - DEBUG - href text: 2018 Development Charges Background Study, content_type: application/pdf
+2026-01-14 23:27:58 - DEBUG - Type: Relevant pdf
+2026-01-14 23:28:07 - DEBUG - Running scrape_all
+2026-01-14 23:28:07 - INFO - Scraping all links from data base
+2026-01-14 23:28:07 - DEBUG - Running scrape_mun_pages on lambtonshores
+2026-01-14 23:28:07 - DEBUG - Change working data to lambtonshores
+2026-01-14 23:28:07 - DEBUG - {'name': 'lambtonshores', 'dir': '/app/data/3.0/municipalities/lambtonshores', 'pdf': {}}
+2026-01-14 23:28:07 - DEBUG - ------------------------------
+2026-01-14 23:28:07 - INFO - Scrapping: https://www.lambtonshores.ca/en/invest-and-build/development-charges.aspx
+2026-01-14 23:28:07 - DEBUG - href text: , content_type: text/html; charset=utf-8
+2026-01-14 23:28:07 - DEBUG - Type: Not pdf

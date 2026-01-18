@@ -1,0 +1,870 @@
+{
+  "lambtonshores": [
+    "https://www.lambtonshores.ca/en/invest-and-build/development-charges.aspx"
+  ],
+  "york": [
+    "https://www.york.ca/business/land-development/development-charges"
+  ],
+  "hamilton": [
+    "https://www.hamilton.ca/build-invest-grow/planning-development/development-charges/development-charges"
+  ],
+  "mississauga": [
+    "https://www.mississauga.ca/services-and-programs/planning-and-development/growth-charges/development-charges/development-charges-by-laws-and-rates/"
+  ],
+  "peelregion": [
+    "https://peelregion.ca/about/finance/development-charges"
+  ],
+  "newtecumseth": [
+    "https://www.newtecumseth.ca/en/business-and-development/Development_Charges.aspx"
+  ],
+  "barrie": [
+    "https://www.barrie.ca/planning-building-infrastructure/development-planning/development-charges"
+  ],
+  "markham": [
+    "https://www.markham.ca/economic-development-business/planning-development-services/development-charges"
+  ],
+  "oakville": [
+    "https://www.oakville.ca/town-hall/budget-finances/growth-infrastructure-financing-tools/development-charges/"
+  ],
+  "innisfil": [
+    "https://innisfil.ca/en/building-and-development/development-charges.aspx"
+  ],
+  "eastgwillimbury": [
+    "https://www.eastgwillimbury.ca/en/government/development-charges.aspx"
+  ],
+  "caledon": [
+    "https://www.caledon.ca/en/town-services/development-charges.aspx"
+  ],
+  "collingwood": [
+    "https://www.collingwood.ca/council-government/budget-taxes/development-charges"
+  ],
+  "citywindsor": [
+    "https://www.citywindsor.ca/residents/building/building-permits/development-charges?utm_source=chatgpt.com"
+  ],
+  "townofbwg": [
+    "https://www.townofbwg.com/en/business-development/development-charges.aspx"
+  ],
+  "king": [
+    "https://www.king.ca/your-local-government/budget-and-finances/development-charges"
+  ],
+  "waterloo": [
+    "https://www.waterloo.ca/en/government/development-charges.aspx"
+  ],
+  "ajax": [
+    "https://www.ajax.ca/en/inside-townhall/development-charges.aspx"
+  ],
+  "whitby": [
+    "https://www.whitby.ca/en/work/development-charges.aspx"
+  ],
+  "brantford": [
+    "https://www.brantford.ca/en/business-and-development/city-of-brantford-development-charges.aspx"
+  ],
+  "townofws": [
+    "https://townofws.ca/work/building-and-renovating/development-charges-costs/"
+  ],
+  "cambridge": [
+    "https://www.cambridge.ca/en/build-invest-grow/Development-Charges.aspx"
+  ],
+  "erin": [
+    "https://www.erin.ca/living-here/home-and-property/building-services/building-fees-development-charges-and-building-by-law"
+  ],
+  "milton": [
+    "https://www.milton.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "richmondhill": [
+    "https://www.richmondhill.ca/en/business/Development-Charges.aspx"
+  ],
+  "vaughan": [
+    "https://www.vaughan.ca/business/development-charges"
+  ],
+  "lincoln": [
+    "https://www.lincoln.ca/build-invest/planning-and-development/development-charges"
+  ],
+  "orillia": [
+    "https://www.orillia.ca/en/living-here/developmentcharges.aspx"
+  ],
+  "pelham": [
+    "https://www.pelham.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "clarington": [
+    "https://www.clarington.net/en/business-and-development/Development-Charges.aspx"
+  ],
+  "thorold": [
+    "https://www.thorold.ca/en/living-here/development-charges.aspx"
+  ],
+  "brant": [
+    "https://www.brant.ca/en/planning-and-Development/development-fees-and-charges.aspx"
+  ],
+  "scugog": [
+    "https://www.scugog.ca/building-development/planning-and-development/development-charges/"
+  ],
+  "haltonhills": [
+    "https://www.haltonhills.ca/en/business/development-charges.aspx"
+  ],
+  "pickering": [
+    "https://www.pickering.ca/en/city-hall/developmentcharges.aspx"
+  ],
+  "saugeenshores": [
+    "https://www.saugeenshores.ca/en/invest-and-plan/development-charges.aspx"
+  ],
+  "grimsby": [
+    "https://www.grimsby.ca/build-and-invest/building-and-planning/development-charges-by-law-and-background-study/"
+  ],
+  "clarence-rockland": [
+    "https://www.clarence-rockland.com/en/batir-et-investir/development-charges.aspx"
+  ],
+  "casselman": [
+    "https://www.casselman.ca/en/citizen-services/construction-and-planning/development-charges"
+  ],
+  "lasalle": [
+    "https://www.lasalle.ca/en/build-here/Development-Charges-And-Fees.aspx"
+  ],
+  "essatownship": [
+    "https://www.essatownship.on.ca/development-construction/planning-development-services/development-charges/"
+  ],
+  "arnprior": [
+    "https://www.arnprior.ca/en/building-and-planning/development-charges.aspx"
+  ],
+  "centrewellington": [
+    "https://www.centrewellington.ca/township-services/development-charges/"
+  ],
+  "stratford": [
+    "https://www.stratford.ca/en/inside-city-hall/planning.aspx#Development-Charges"
+  ],
+  "cityofkingston": [
+    "https://www.cityofkingston.ca/planning-and-development/development-fees-and-charges/"
+  ],
+  "kincardine": [
+    "https://www.kincardine.ca/build-invest-and-grow/development-planning-and-zoning/development-charges/"
+  ],
+  "tecumseh": [
+    "https://www.tecumseh.ca/business-and-development/building-and-renovating/"
+  ],
+  "oro-medonte": [
+    "https://www.oro-medonte.ca/living-here/development-charges/"
+  ],
+  "springwater": [
+    "https://www.springwater.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "belleville": [
+    "https://www.belleville.ca/en/do-business/development-charges.aspx"
+  ],
+  "haldimandcounty": [
+    "https://www.haldimandcounty.ca/government-administration/budget-and-finances/development-charges/"
+  ],
+  "aylmer": [
+    "https://aylmer.ca/town-hall/planning-and-development/development-charges/"
+  ],
+  "wilmot": [
+    "https://www.wilmot.ca/en/doing-business/Development-Charges.aspx"
+  ],
+  "georgina": [
+    "https://www.georgina.ca/municipal-government/development-charges"
+  ],
+  "cavanmonaghan": [
+    "https://www.cavanmonaghan.net/en/news/development-charges-bill-23-changes.aspx"
+  ],
+  "eastgarafraxa": [
+    "https://www.eastgarafraxa.ca/en/do-business/development-charges.aspx"
+  ],
+  "westlincoln": [
+    "https://www.westlincoln.ca/en/build-and-invest/planning-and-development.aspx"
+  ],
+  "westperth": [
+    "https://www.westperth.com/en/business/development-charges.aspx"
+  ],
+  "kingsville": [
+    "https://www.kingsville.ca/en/town-hall/development-charges.aspx"
+  ],
+  "cramahe": [
+    "https://www.cramahe.ca/en/municipal-government/development-charges.aspx"
+  ],
+  "brighton": [
+    "https://www.brighton.ca/en/municipal-services/development-charges.aspx"
+  ],
+  "middlesexcentre": [
+    "https://www.middlesexcentre.ca/services/businesses/development-charges"
+  ],
+  "oxfordcounty": [
+    "https://www.oxfordcounty.ca/en/your-government/development-charges-and-fees.aspx"
+  ],
+  "southfrontenac": [
+    "https://www.southfrontenac.net/building-and-development/building/building-fees/development-charges/"
+  ],
+  "plympton-wyoming": [
+    "https://www.plympton-wyoming.com/en/doing-business/development-charges.aspx"
+  ],
+  "simcoe": [
+    "https://simcoe.ca/simcoe-business/finance/development-charges/"
+  ],
+  "cityofwoodstock": [
+    "https://www.cityofwoodstock.ca/en/residential-services/development-charges.aspx"
+  ],
+  "centrehastings": [
+    "https://centrehastings.com/building-development/planning-and-development/development-charges/"
+  ],
+  "wellesley": [
+    "https://www.wellesley.ca/en/doing-business/development-charges.aspx"
+  ],
+  "alfred-plantagenet": [
+    "https://www.alfred-plantagenet.com/en/business-and-development/redevances-damenagement.aspx"
+  ],
+  "townofstmarys": [
+    "https://www.townofstmarys.com/en/doing-business/Planning-Fees-and-Development-Charges.aspx"
+  ],
+  "peterborough": [
+    "https://www.peterborough.ca/en/doing-business/development-charges.aspx"
+  ],
+  "ezt": [
+    "https://www.ezt.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "porthope": [
+    "https://www.porthope.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "thecounty": [
+    "https://www.thecounty.ca/residents/services/finance/"
+  ],
+  "sarnia": [
+    "https://www.sarnia.ca/development-charges-guidelines/"
+  ],
+  "owensound": [
+    "https://www.owensound.ca/business-building-development/planning-and-development/development-charges/"
+  ],
+  "severn": [
+    "https://www.severn.ca/en/build-and-invest/planning-and-development.aspx"
+  ],
+  "woolwich": [
+    "https://www.woolwich.ca/build-invest/development-charges/"
+  ],
+  "adjtos": [
+    "https://www.adjtos.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "norfolkcounty": [
+    "https://www.norfolkcounty.ca/government/financial-information-taxes-rates/financial-information/development-charges/"
+  ],
+  "southgate": [
+    "https://www.southgate.ca/municipal-services/planning-and-land-use/development-charges/"
+  ],
+  "dourodummer": [
+    "https://www.dourodummer.ca/en/planning-and-development/development-charges.aspx"
+  ],
+  "northdundas": [
+    "https://www.northdundas.com/business-development/building/development-charges"
+  ],
+  "gbtownship": [
+    "https://www.gbtownship.ca/en/business-and-development/development-charges-and-fees.aspx"
+  ],
+  "zorra": [
+    "https://www.zorra.ca/our-services/building-and-drainage/development-charges/"
+  ],
+  "tiny": [
+    "https://www.tiny.ca/building-tiny/getting-started/building-vacant-lot/development-charges"
+  ],
+  "carletonplace": [
+    "https://carletonplace.ca/town/municipal-services-info/development-services"
+  ],
+  "trentlakes": [
+    "https://www.trentlakes.ca/en/build/development-charges.aspx"
+  ],
+  "nationmun": [
+    "https://nationmun.ca/en/council-staff/by-laws-policies"
+  ],
+  "tayvalleytwp": [
+    "https://www.tayvalleytwp.ca/en/living-here/building-applications.aspx#Development-Charges"
+  ],
+  "dufferincounty": [
+    "https://www.dufferincounty.ca/building-services/fees-by-laws/"
+  ],
+  "prescott": [
+    "https://www.prescott.ca/town-hall/by-laws-policies/"
+  ],
+  "petawawa": [
+    "https://www.petawawa.ca/business/building-department/development-charges/"
+  ],
+  "gravenhurst": [
+    "https://www.gravenhurst.ca/business-building-development/building-and-planning/development-charges/"
+  ],
+  "southhuron": [
+    "https://www.southhuron.ca/build-invest/building/development-charges/"
+  ],
+  "cornwall": [
+    "https://www.cornwall.ca/en/do-business/development-charges.aspx"
+  ],
+  "lvtownship": [
+    "https://www.lvtownship.ca/en/invest-and-build/development-charges.aspx"
+  ],
+  "lanarkcounty": [
+    "https://www.lanarkcounty.ca/en/county-government/budget-and-finance.aspx"
+  ],
+  "mulmur": [
+    "https://mulmur.ca/build/development-charges"
+  ],
+  "southstormont": [
+    "https://www.southstormont.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "letstalkleamington": [
+    "https://letstalkleamington.com/development-charges-review"
+  ],
+  "midland": [
+    "https://www.midland.ca/en/business-development/development-charges.aspx"
+  ],
+  "northbay": [
+    "https://northbay.ca/services-payments/building-development/development-charges/"
+  ],
+  "brucecounty": [
+    "https://www.brucecounty.on.ca/development-charges"
+  ],
+  "ottawa": [
+    "https://ottawa.ca/en/planning-development-and-construction/building-and-renovating/forms-applications-and-fees"
+  ],
+  "perrytwp": [
+    "https://www.perrytwp.org/2158/Fee-Schedule"
+  ],
+  "southwold": [
+    "https://www.southwold.ca/en/municipal-office/2020-70-development-charges-by-law.aspx"
+  ],
+  "stcatharines": [
+    "https://www.stcatharines.ca/en/planning-and-development/development-charges.aspx"
+  ],
+  "thebluemountains": [
+    "https://www.thebluemountains.ca/planning-building-construction/development-charges"
+  ],
+  "limerick": [
+    "https://limerick.ca/services/building-planning/"
+  ],
+  "lanarkhighlands": [
+    "http://www.lanarkhighlands.ca"
+  ],
+  "townshipsofheadclaramaria": [
+    "https://townshipsofheadclaramaria.ca"
+  ],
+  "antownship": [
+    "https://www.antownship.ca/en/township-services/planning-department.aspx"
+  ],
+  "clearview": [
+    "https://www.clearview.ca/building-planning/development-charges"
+  ],
+  "civiclive": [
+    "https://kirklandlake.hosted.civiclive.com/common/pages/DownloadFileByUrl.aspx?key=QIYOY38AnhhZTjT4cbTQO8uxHsBoCXOWaVI3tqcK%2FqsOKMnlGbG%2FeNJgpUahq5KXflifot903%2F9uNGu3h9vW70y04f2FXR5USjFZEVZOC4dUOCzaSUJ9kFN90cwAX%2FTqp269mEBO%2BZ6WEXeToMKKBZxR875JbZj7q7QV3i6auZLThsHFj9XDMA%2BAgK%2BtB50%2FSJEDr42I3m%2FNIZgZeU0XO1Er2jcQIRh4y2a5c4VtHJxiWiLh"
+  ],
+  "westelgin": [
+    "https://www.westelgin.net/en/business-and-development/resources/Documents/Development-Charges-Background-Study.pdf"
+  ],
+  "uxbridge": [
+    "https://www.uxbridge.ca/en/your-local-government/development-charges-background-study.aspx"
+  ],
+  "municipalityofkillarney": [
+    "http://www.municipalityofkillarney.ca/images/support/municipal-services/bylaws/fees-charges_by-law_2022.pdf"
+  ],
+  "carling": [
+    "https://carling.ca/business-in-carling/building-services/"
+  ],
+  "algonquinhighlands": [
+    "https://www.algonquinhighlands.ca/municipal-services/finance/comprehensive-fees-charges-by-law/"
+  ],
+  "brampton": [
+    "https://www.brampton.ca/EN/Business/planning-development/Development-Charges"
+  ],
+  "durham": [
+    "https://www.durham.ca/en/doing-business/development-charges.aspx?utm_source=chatgpt.com"
+  ],
+  "ingersoll": [
+    "https://www.ingersoll.ca/media/ajtdfrpq/fact-sheet-development-charges-2024-jun-13-rev.pdf"
+  ],
+  "perth": [
+    "https://www.perth.ca/media/gahltapx/2024-devlopment-charges-web-info-002.pdf"
+  ],
+  "alberton": [
+    "https://alberton.ca/building/"
+  ],
+  "opencouncil": [
+    "https://opencouncil.ca/development-charges/"
+  ],
+  "wasagabeach": [
+    "https://www.wasagabeach.com/en/town-and-government/development-charges.aspx"
+  ],
+  "hbmtwp": [
+    "https://www.hbmtwp.ca/news/posts/public-meeting-notice-proposed-development-charges/"
+  ],
+  "smithsfalls": [
+    "https://www.smithsfalls.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "niagarafalls": [
+    "https://niagarafalls.ca/city-hall/building/development-charges.aspx"
+  ],
+  "burlington": [
+    "http://burlington.ca/developmentcharges"
+  ],
+  "blrtownship": [
+    "https://blrtownship.ca"
+  ],
+  "burpeemills": [
+    "https://www.burpeemills.com/municipality/by-laws/"
+  ],
+  "speakuplincoln": [
+    "https://speakuplincoln.ca/development-charges-in-lincoln"
+  ],
+  "townofgrandvalley": [
+    "https://www.townofgrandvalley.ca/media/qdged4lf/brochure-development-charges-july-2024.pdf?utm_source=chatgpt.com"
+  ],
+  "duttondunwich": [
+    "https://www.duttondunwich.on.ca/en/business-and-development/resources/2024-16-DC-By-law.pdf"
+  ],
+  "lakeshore": [
+    "https://www.lakeshore.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "huronkinloss": [
+    "https://www.huronkinloss.com/build-invest-and-grow/development-charges/"
+  ],
+  "forterie": [
+    "https://www.forterie.ca/en/build-and-invest/development-charges.aspx"
+  ],
+  "get": [
+    "https://www.get.on.ca/doing-business-here/development-charges"
+  ],
+  "dubreuilville": [
+    "https://dubreuilville.ca/town-hall/applications-licenses-permits/"
+  ],
+  "matticevalcote": [
+    "https://www.matticevalcote.ca/en/zonage-et-plan-officiel"
+  ],
+  "osmtownship": [
+    "https://www.osmtownship.ca/media/blhlz4ls/2020-60-planning-development-charges.pdf"
+  ],
+  "greatermadawaska": [
+    "https://www.greatermadawaska.com/en/business-and-development/development-charges.aspx"
+  ],
+  "dysartetal": [
+    "https://www.dysartetal.ca/en/build-and-invest/Planning%20Resources/Administration%20Fees.pdf"
+  ],
+  "algonquin": [
+    "https://www.algonquin.org/egov/documents/1461092695_22856.pdf"
+  ],
+  "portcolborne": [
+    "https://www.portcolborne.ca/en/business-and-development/Building_Permit_Fees_and_Development_Charges.aspx"
+  ],
+  "penetanguishene": [
+    "https://www.penetanguishene.ca/business-and-development/building-department/development-charges-and-building-fees/"
+  ],
+  "mindenhills": [
+    "https://www.mindenhills.ca/en/resources/pdfs/By-law-24-77-Fees-and-Charges.pdf"
+  ],
+  "orangeville": [
+    "https://www.orangeville.ca/en/doing-business/development-fees-and-charges.aspx"
+  ],
+  "mapleton": [
+    "https://mapleton.ca/business/building/development-charges"
+  ],
+  "kitchener": [
+    "https://www.kitchener.ca/en/Development-and-construction/development-charges.aspx"
+  ],
+  "bayham": [
+    "https://www.bayham.on.ca/municipal-office/building-services/"
+  ],
+  "newmarket": [
+    "https://newmarket.ca/TownGovernment/Pages/Budgets%20and%20Finances/Development-Charges.aspx"
+  ],
+  "ramara": [
+    "https://www.ramara.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "johnsontownship": [
+    "https://johnsontownship.ca/planning/"
+  ],
+  "atikokan": [
+    "https://atikokan.ca/business-development/planning-zoning/"
+  ],
+  "puslinch": [
+    "https://puslinch.ca/wp-content/uploads/2024/09/BL2024-053-2024-Development-Charges-By-law.pdf"
+  ],
+  "assiginack": [
+    "https://www.assiginack.ca/services/building-information/"
+  ],
+  "chisholm": [
+    "https://chisholm.ca/en/municipal-services/building-department"
+  ],
+  "townshipofhornepayne": [
+    "https://www.townshipofhornepayne.ca/media/zcrlemnj/2044-comprehensive-user-fees-and-service-charges-new-fees-2024-updated-full.pdf"
+  ],
+  "melancthontownship": [
+    "https://melancthontownship.ca/wp-content/uploads/2024/07/Development-Charges-By-law-30-2024.pdf"
+  ],
+  "dnetownship": [
+    "https://www.dnetownship.ca/doing-business/planning-overview/development-charges"
+  ],
+  "shelburne": [
+    "https://www.shelburne.ca/en/town-hall/development-charge-annual-summary.aspx"
+  ],
+  "meaford": [
+    "https://www.meaford.ca/en/our-government/development-charges.aspx"
+  ],
+  "malahide": [
+    "https://www.malahide.ca/en/municipal-office/planning-development-charges.aspx"
+  ],
+  "notl": [
+    "https://www.notl.com/building-services"
+  ],
+  "stthomas": [
+    "https://www.stthomas.ca/city_hall/planning_and_building_services/building_services/development_charges"
+  ],
+  "kawarthalakes": [
+    "https://www.kawarthalakes.ca/en/municipal-services/resources/Major-Projects/CKL-2019-DCBS---Final.pdf"
+  ],
+  "papineaucameron": [
+    "http://papineaucameron.ca/buildingdemolition-permit-application/"
+  ],
+  "dawneuphemia": [
+    "https://dawneuphemia.ca"
+  ],
+  "trenthills": [
+    "https://www.trenthills.ca/business-development/development-charges/"
+  ],
+  "thamescentre": [
+    "https://www.thamescentre.on.ca/sites/default/files/2024-03/Municipality%20of%20Thames%20Centre%20Development%20Charges%20Pamphlet%207MAR-31DEC2024_0.pdf?utm_source=chatgpt.com"
+  ],
+  "tillsonburg": [
+    "https://www.tillsonburg.ca/town-hall/plans-reports-and-studies/development-charges-study/"
+  ],
+  "emo": [
+    "https://emo.ca"
+  ],
+  "parrysound": [
+    "https://www.parrysound.ca/news/posts/development-charge-by-laws-passed/"
+  ],
+  "loyalist": [
+    "https://www.loyalist.ca/en/council-and-administration/resources/Documents/HEMSON_-Loyalist-DCBS---December-2021.pdf"
+  ],
+  "nbmca": [
+    "https://nbmca.ca/planning-development-permits/"
+  ],
+  "chatsworth": [
+    "https://chatsworth.ca/contact/departments/"
+  ],
+  "wellington-north": [
+    "https://www.wellington-north.com/sites/default/files/2024-12/12-24-Development%20Charges%20Adjustment%20Notice_2025.v2.pdf"
+  ],
+  "grey": [
+    "https://www.grey.ca/government/development-charges"
+  ],
+  "goderich": [
+    "https://www.goderich.ca/en/doing-business/development-charges.aspx"
+  ],
+  "westnipissing": [
+    "https://www.westnipissing.ca/business/building-and-planning/planning-and-development/"
+  ],
+  "rideaulakes": [
+    "https://www.rideaulakes.ca/grow/plans-programs/planning-services/development-charges"
+  ],
+  "lambtononline": [
+    "https://www.lambtononline.ca/en/business-and-development/resources/Documents/BuildingServices/Brooke-Alvinston-Bldg-Permit-Rates-2024.pdf"
+  ],
+  "elliotlake": [
+    "https://www.elliotlake.ca/en/city-hall/resources/Documents/23-113---2024-User-Fees.pdf"
+  ],
+  "municipalityofbluewater": [
+    "https://www.municipalityofbluewater.ca/business-building-and-development/building-and-renovating/development-charges-rates/"
+  ],
+  "brockville": [
+    "https://brockville.com/bylaw/development-charges/"
+  ],
+  "northgrenville": [
+    "https://www.northgrenville.ca/business-investment/planning-and-development/development-charges"
+  ],
+  "centralelgin": [
+    "https://www.centralelgin.org/en/building-and-development/development-charges.aspx"
+  ],
+  "madawaskavalley": [
+    "https://www.madawaskavalley.ca/wp-content/uploads/2022/12/Madawaska-Valley-DC-Report.pdf"
+  ],
+  "northhuron": [
+    "https://www.northhuron.ca/en/build-invest-grow/development-charges.aspx"
+  ],
+  "russell": [
+    "https://www.russell.ca/en/build-and-invest/development-charges.aspx"
+  ],
+  "warwicktownship": [
+    "https://www.warwicktownship.ca/en/resources/Warwick-DC-Report---Final---Revised.pdf"
+  ],
+  "escribemeetings": [
+    "https://pub-tweed.escribemeetings.com/filestream.ashx?DocumentId=1104"
+  ],
+  "welland": [
+    "https://www.welland.ca/Planning/DevelopmentChgs.asp"
+  ],
+  "chatham-kent": [
+    "https://www.chatham-kent.ca/business/developmentcharges/Pages/Municipal-Building-Development-Charges.aspx"
+  ],
+  "admastonbromley": [
+    "https://admastonbromley.com/building-sewage/"
+  ],
+  "publicboard": [
+    "https://www.publicboard.ca/en/about-gecdsb/education-development-charges.aspx"
+  ],
+  "stclairtownship": [
+    "https://www.stclairtownship.ca/government/departments-2/building-plumbing-permits/stclair2024develpmentchargesjan182024/"
+  ],
+  "mcnabbraeside": [
+    "https://www.mcnabbraeside.com/banner/development-charges-background-study/"
+  ],
+  "carlowmayo": [
+    "https://carlowmayo.ca"
+  ],
+  "southbrucepeninsula": [
+    "https://www.southbrucepeninsula.com/en/your-community/resources/Building/Development-Charges-Pamphlet-October-19-2020.pdf"
+  ],
+  "wellington": [
+    "https://www.wellington.ca/business-development/planning-development/development-charges"
+  ],
+  "huroneast": [
+    "https://www.huroneast.com/en/town-hall/resources/Budget-and-finance/21-011---Fees-By-law-with-Schedules.pdf"
+  ],
+  "greaternapanee": [
+    "https://www.greaternapanee.com/build/building-construction/development-charges/"
+  ],
+  "pertheast": [
+    "https://www.pertheast.ca/en/municipal-services/officialandsite.aspx"
+  ],
+  "essex": [
+    "https://www.essex.ca/en/build/developmentcharges.aspx"
+  ],
+  "minto": [
+    "https://www.town.minto.on.ca/residents/building-and-planning/development-charges"
+  ],
+  "gotothunderbay": [
+    "https://gotothunderbay.ca/why-thunder-bay/low-cost/"
+  ],
+  "montaguetownship": [
+    "https://www.montaguetownship.ca/residents/home-property/construction-renovation-projects"
+  ],
+  "amherstburg": [
+    "https://www.amherstburg.ca/en/do-business/new-development-processandprogress.aspx"
+  ],
+  "nipigon": [
+    "https://www.nipigon.net"
+  ],
+  "aurora": [
+    "https://www.aurora.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "addingtonhighlands": [
+    "https://addingtonhighlands.ca/services/planning/planning-act-applications/tariff-of-fees-bylaw/"
+  ],
+  "ignace": [
+    "https://www.ignace.ca/business/planning-and-development/development-charges"
+  ],
+  "whitestone": [
+    "http://www.whitestone.ca/p/building-services"
+  ],
+  "leeds1000islands": [
+    "https://www.leeds1000islands.ca/en/growing/Development-Charges.aspx"
+  ],
+  "iroquoisfalls": [
+    "https://www.iroquoisfalls.com/files/TOIFDRAFTZONINGBYLAW-Public.pdf."
+  ],
+  "townshipofbrock": [
+    "https://www.townshipofbrock.ca/en/building-and-business-development/development-charges.aspx"
+  ],
+  "markstay-warren": [
+    "http://www.markstay-warren.ca"
+  ],
+  "mycallander": [
+    "https://www.mycallander.ca/"
+  ],
+  "huntsville": [
+    "https://www.huntsville.ca/en/home-property-and-planning/development-charges.aspx"
+  ],
+  "northumberland": [
+    "https://www.northumberland.ca/en/business-and-development/bill-23-changes-to-development-charges.aspx"
+  ],
+  "london": [
+    "https://london.ca/business-development/development-charges"
+  ],
+  "marmoraandlake": [
+    "https://marmoraandlake.ca"
+  ],
+  "hanover": [
+    "https://www.hanover.ca/building-planning/planning-development"
+  ],
+  "lucanbiddulph": [
+    "https://www.lucanbiddulph.on.ca/,"
+  ],
+  "easthawkesbury": [
+    "https://www.easthawkesbury.ca/en/business-development/planning-and-development/"
+  ],
+  "howick": [
+    "https://www.howick.ca/build-development/planning-development"
+  ],
+  "schreiber": [
+    "http://schreiber.ca/fees-and-charges/"
+  ],
+  "smoothrockfalls": [
+    "https://www.smoothrockfalls.ca/"
+  ],
+  "oshawa": [
+    "https://www.oshawa.ca/en/business-development/development-charges.aspx"
+  ],
+  "amaranth": [
+    "https://www.amaranth.ca/municipal-government/planning-development/"
+  ],
+  "athenstownship": [
+    "https://athenstownship.ca/"
+  ],
+  "bracebridge": [
+    "https://www.bracebridge.ca/town-services/building-services/development-charges/"
+  ],
+  "petrolialambtonindependent": [
+    "https://petrolialambtonindependent.ca/2024/02/26/development-fees-go-into-effect-in-petrolia-in-august/"
+  ],
+  "northdumfries": [
+    "https://www.northdumfries.ca/en/doing-business/development-charges.aspx"
+  ],
+  "southwestmiddlesex": [
+    "https://www.southwestmiddlesex.ca/"
+  ],
+  "enniskillen": [
+    "https://www.enniskillen.ca/services/buildingplanning/"
+  ],
+  "guelph": [
+    "https://guelph.ca/city-hall/budget-and-finance/development-charges/"
+  ],
+  "westgrey": [
+    "https://www.westgrey.com/en/services/resources/Waste-Management/2025-Development-Charges-Brochure.pdf"
+  ],
+  "gorebay": [
+    "http://www.gorebay.ca"
+  ],
+  "rrfdc": [
+    "https://rrfdc.on.ca"
+  ],
+  "townofmono": [
+    "https://townofmono.com/planning/development-permit-process"
+  ],
+  "oliverpaipoonge": [
+    "https://oliverpaipoonge.ca/"
+  ],
+  "powassan": [
+    "https://www.powassan.net"
+  ],
+  "muskokalakes": [
+    "https://www.muskokalakes.ca/en/resourcesGeneral/Documents/DevelopmentServices/2025-DC-Pamphlet.pdf"
+  ],
+  "gananoque": [
+    "https://www.gananoque.ca/town-hall/planning-and-development/development-charges"
+  ],
+  "mississippimills": [
+    "https://www.mississippimills.ca/en/build-and-invest/development-charges.aspx"
+  ],
+  "marathon": [
+    "https://www.marathon.ca"
+  ],
+  "beckwith": [
+    "https://twp.beckwith.on.ca/wp-content/uploads/Lanark-County-Development-Charges-Pamphlet-Effective-Nov28-22-2023.pdf"
+  ],
+  "ektwp": [
+    "https://ektwp.ca/"
+  ],
+  "townofkearney": [
+    "https://www.townofkearney.ca/planning,"
+  ],
+  "selwyntownship": [
+    "https://www.selwyntownship.ca/en/township-hall/buildingservices.aspx"
+  ],
+  "leedsgrenville": [
+    "https://invest.leedsgrenville.com/en/locate-grow/development-charges.aspx"
+  ],
+  "cochraneontario": [
+    "https://cochraneontario.com/business/planning-development/"
+  ],
+  "hastingshighlands": [
+    "https://www.hastingshighlands.ca/municipal-services/contact-us/"
+  ],
+  "centralmanitoulin": [
+    "http://www.centralmanitoulin.ca"
+  ],
+  "townofnemi": [
+    "https://www.townofnemi.on.ca"
+  ],
+  "cobourg": [
+    "https://www.cobourg.ca/en/resources/BLDG-Attachments/2024_Development-Charges-Fee-Schedule-effective-Jan-4---Dec-31_2024-002.pdf"
+  ],
+  "greatersudbury": [
+    "https://www.greatersudbury.ca/live/building-and-renovating/development-charges/"
+  ],
+  "picklelake": [
+    "http://picklelake.ca"
+  ],
+  "toronto": [
+    "https://www.toronto.ca/city-government/budget-finances/city-finance/development-charges/development-charges-bylaws-rates/",
+    "https://www.toronto.ca/city-government/budget-finances/city-finance/development-charges/development-charges-bylaws-rates/previous-dc-rates/"
+  ],
+  "stonemills": [
+    "https://www.stonemills.com/"
+  ],
+  "quintewest": [
+    "https://quintewest.ca/building-renovating/development-charges/"
+  ],
+  "snnf": [
+    "https://www.snnf.ca/town-hall/development/"
+  ],
+  "redlake": [
+    "https://www.redlake.ca/business-and-development/building-and-renovating/building-permits/"
+  ],
+  "adelaidemetcalfe": [
+    "https://www.adelaidemetcalfe.on.ca/dc"
+  ],
+  "211ontario": [
+    "https://211ontario.ca/service/65292664/temagami-municipality-of-building-and-planning/"
+  ],
+  "temiskamingshores": [
+    "https://www.temiskamingshores.ca"
+  ],
+  "greyhighlands": [
+    "https://www.greyhighlands.ca/en/business-and-development/development-charges.aspx"
+  ],
+  "charltonanddack": [
+    "http://www.charltonanddack.com"
+  ],
+  "mcmurrichmonteith": [
+    "https://www.mcmurrichmonteith.com/bylaws"
+  ],
+  "blindriver": [
+    "https://www.blindriver.ca/en/business-development/planning-applications.aspx"
+  ],
+  "cityofdawson": [
+    "https://cityofdawson.ca/p/planning-fees-charges-2024"
+  ],
+  "arran-elderslie": [
+    "http://www.arran-elderslie.ca/"
+  ],
+  "siouxlookout": [
+    "https://www.siouxlookout.ca/en/build-and-invest/permit-fees.aspx"
+  ],
+  "stirling-rawdon": [
+    "https://www.stirling-rawdon.com"
+  ],
+  "mallorytown": [
+    "https://mallorytown.ca"
+  ],
+  "terracebay": [
+    "https://www.terracebay.ca/government/municipal-information/"
+  ],
+  "wawa": [
+    "https://www.wawa.cc/en/business-and-development/planning-and-development.aspx"
+  ],
+  "bonnecherevalleytwp": [
+    "https://www.bonnecherevalleytwp.com/"
+  ],
+  "centralhuron": [
+    "https://www.centralhuron.ca/development-charges"
+  ],
+  "hortontownship": [
+    "https://www.hortontownship.ca/departments/finance/2024-development-charges-study-7181.html"
+  ],
+  "wainfleet": [
+    "https://www.wainfleet.ca/build-and-invest/planning-services/development-charges"
+  ],
+  "manitouwadge": [
+    "https://www.manitouwadge.ca"
+  ],
+  "plummertownship": [
+    "https://plummertownship.ca"
+  ]
+}
